@@ -55,6 +55,16 @@ Opa-line-ai-bot-web/
 
 > **填寫規範**：請每次完成任務後，將最新的一筆日誌加在**本區塊的最上方**。
 
+### [2026-12-04 09:30] - 同步雲端女客師傅名冊 & 官網頂部導覽列新增「LINE 諮詢」按鈕
+- **操作者**：Antigravity (電腦端)
+- **本次改動內容**：
+  1. **下架移除**：依雲端「客戶端／後台端」最新名冊，將雙北 **RY** 完整下架（自 `data/masters_profile.json`、`static/js/customer.js` 內嵌名冊、`data/reviews.json` 與 `static/masters/taipei/` 移除）。
+  2. **分類調整**：**Finn** 依雲端名冊調整為「一日男友」專屬（移除雙北舒緩按摩分類及 `static/masters/taipei/Finn.*`）。
+  3. **師傅正名**：高雄駐點原 **ZEUS** 對齊雲端最新檔名 `TOP_179_78_32.jpg` 正名為 **TOP**（相簿圖檔同步改名為 `TOP.webp` / `TOP.jpg`）。
+  4. **跨區保留確認**：經使用者確認，後台仍保留的台中 **LG** 與台中/高雄 **Frank** 維持現有上架狀態。
+  5. **右上角新增 LINE 諮詢按鈕**：於頂部導覽列「線上預約」左側新增翠綠色「LINE 諮詢」按鈕（直連 `https://line.me/R/ti/p/@973sfpws`）。
+  6. **相簿同步與快取更新**：同步更新 `Circle`、`Wayne` 最新一日男友雲端照片並清理 `S` 重複輪播圖項；`index.html` 腳本版本號升級為 `v=8.4` 並推送至 GitHub Pages。
+
 ### [2026-11-24 22:15] - SEO 優化全面落地：robots.txt、sitemap.xml、Canonical、Open Graph、Favicon 與 JSON-LD 結構化資料
 - **操作者**：Antigravity (電腦端)
 - **本次改動內容**：

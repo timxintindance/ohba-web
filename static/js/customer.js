@@ -221,7 +221,7 @@ function renderServices() {
   });
 }
 
-// 🌸 44 位精選師傅完整名冊內嵌備援 (確保 0 延遲、永不空白)
+// 🌸 43 位精選師傅完整名冊內嵌備援 (確保 0 延遲、永不空白)
 const EMBEDDED_MASTERS = [
   {
     "name": "Calvin",
@@ -291,9 +291,8 @@ const EMBEDDED_MASTERS = [
   },
   {
     "name": "Finn",
-    "region": "雙北 / 一日男友",
+    "region": "一日男友",
     "regions": [
-      "雙北",
       "一日男友"
     ],
     "is_date_boyfriend": true,
@@ -310,8 +309,7 @@ const EMBEDDED_MASTERS = [
     "bio": "身形標準 (182cm/70kg)，性格細膩紳士。擅長傾聽陪伴、約會伴遊與溫柔舒壓，深受女性貴賓高度好評與指名。",
     "avatar": "/static/masters/date_club/Finn.webp",
     "images": [
-      "/static/masters/date_club/Finn.webp",
-      "/static/masters/taipei/Finn.webp"
+      "/static/masters/date_club/Finn.webp"
     ],
     "specialties": [
       "一日男友約會陪伴",
@@ -1071,37 +1069,6 @@ const EMBEDDED_MASTERS = [
     "id": 27
   },
   {
-    "name": "RY",
-    "region": "雙北",
-    "regions": [
-      "雙北"
-    ],
-    "is_date_boyfriend": false,
-    "height": 176,
-    "weight": 81,
-    "age": 43,
-    "title": "雙北首席 · 舒緩芳療男師",
-    "tags": [
-      "紳士體貼",
-      "手法細膩",
-      "力道可調",
-      "雙北推薦"
-    ],
-    "bio": "雙北地區資深男師 (176cm/81kg)。注重女性貴賓私密感受與力道偏好，手法純熟細膩，提供頂級西門工作室與外出到府舒壓體驗。",
-    "avatar": "/static/masters/taipei/RY.webp",
-    "images": [
-      "/static/masters/taipei/RY.webp"
-    ],
-    "specialties": [
-      "高級指油壓芳療",
-      "深層筋膜舒緩",
-      "身體全效油推"
-    ],
-    "rating": 9.9,
-    "review_count": 50,
-    "id": 28
-  },
-  {
     "name": "Rex",
     "region": "雙北",
     "regions": [
@@ -1184,7 +1151,6 @@ const EMBEDDED_MASTERS = [
     "avatar": "/static/masters/taipei/S_1.webp",
     "images": [
       "/static/masters/taipei/S_1.webp",
-      "/static/masters/taipei/S_2.webp",
       "/static/masters/taipei/S_2.webp"
     ],
     "specialties": [
@@ -1385,7 +1351,7 @@ const EMBEDDED_MASTERS = [
     "id": 37
   },
   {
-    "name": "ZEUS",
+    "name": "TOP",
     "region": "高雄",
     "regions": [
       "高雄",
@@ -1403,9 +1369,9 @@ const EMBEDDED_MASTERS = [
       "專業舒壓"
     ],
     "bio": "健美結實身材 (179cm/78kg)，陽光成熟魅力。手法剛柔並濟，擅長運動釋壓與貼心陪伴。",
-    "avatar": "/static/masters/kaohsiung/ZEUS.webp",
+    "avatar": "/static/masters/kaohsiung/TOP.webp",
     "images": [
-      "/static/masters/kaohsiung/ZEUS.webp"
+      "/static/masters/kaohsiung/TOP.webp"
     ],
     "specialties": [
       "一日男友約會陪伴",
