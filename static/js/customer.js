@@ -221,7 +221,7 @@ function renderServices() {
   });
 }
 
-// 🌸 43 位精選師傅完整名冊內嵌備援 (確保 0 延遲、永不空白)
+// 🌸 41 位精選師傅完整名冊內嵌備援 (確保 0 延遲、永不空白)
 const EMBEDDED_MASTERS = [
   {
     "name": "Calvin",
@@ -291,8 +291,9 @@ const EMBEDDED_MASTERS = [
   },
   {
     "name": "Finn",
-    "region": "一日男友",
+    "region": "雙北 / 一日男友",
     "regions": [
+      "雙北",
       "一日男友"
     ],
     "is_date_boyfriend": true,
@@ -309,7 +310,8 @@ const EMBEDDED_MASTERS = [
     "bio": "身形標準 (182cm/70kg)，性格細膩紳士。擅長傾聽陪伴、約會伴遊與溫柔舒壓，深受女性貴賓高度好評與指名。",
     "avatar": "/static/masters/date_club/Finn.webp",
     "images": [
-      "/static/masters/date_club/Finn.webp"
+      "/static/masters/date_club/Finn.webp",
+      "/static/masters/taipei/Finn.webp"
     ],
     "specialties": [
       "一日男友約會陪伴",
@@ -355,9 +357,8 @@ const EMBEDDED_MASTERS = [
   },
   {
     "name": "Vito",
-    "region": "雙北 / 一日男友",
+    "region": "一日男友",
     "regions": [
-      "雙北",
       "一日男友"
     ],
     "is_date_boyfriend": true,
@@ -371,8 +372,7 @@ const EMBEDDED_MASTERS = [
     "bio": "身形標準 (186cm/70kg)，性格細膩紳士。擅長傾聽陪伴、約會伴遊與溫柔舒壓，深受女性貴賓高度好評與指名。",
     "avatar": "/static/masters/date_club/Vito.webp",
     "images": [
-      "/static/masters/date_club/Vito.webp",
-      "/static/masters/taipei/Vito.webp"
+      "/static/masters/date_club/Vito.webp"
     ],
     "specialties": [
       "一日男友約會陪伴",
@@ -385,29 +385,30 @@ const EMBEDDED_MASTERS = [
   },
   {
     "name": "Wayne",
-    "region": "雙北 / 一日男友",
+    "region": "雙北",
     "regions": [
-      "雙北",
-      "一日男友"
+      "雙北"
     ],
-    "is_date_boyfriend": true,
+    "is_date_boyfriend": false,
     "height": 177,
     "weight": 68,
     "age": 21,
-    "title": "人氣男師 · 一日男友",
+    "title": "雙北首席 · 舒緩芳療男師",
     "tags": [
-      "一日男友首選"
+      "紳士體貼",
+      "手法細膩",
+      "力道可調",
+      "雙北推薦"
     ],
-    "bio": "身形標準 (177cm/68kg)，性格細膩紳士。擅長傾聽陪伴、約會伴遊與溫柔舒壓，深受女性貴賓高度好評與指名。",
-    "avatar": "/static/masters/date_club/Wayne.webp",
+    "bio": "雙北地區資深男師 (177cm/68kg)。注重女性貴賓私密感受與力道偏好，手法純熟細膩，提供頂級西門工作室與外出到府舒壓體驗。",
+    "avatar": "/static/masters/taipei/Wayne.webp",
     "images": [
-      "/static/masters/date_club/Wayne.webp",
       "/static/masters/taipei/Wayne.webp"
     ],
     "specialties": [
-      "一日男友約會陪伴",
-      "指壓油壓深度放鬆",
-      "深層筋膜釋壓"
+      "高級指油壓芳療",
+      "深層筋膜舒緩",
+      "身體全效油推"
     ],
     "rating": 10.0,
     "review_count": 42,
@@ -449,10 +450,9 @@ const EMBEDDED_MASTERS = [
     "region": "台中 / 高雄",
     "regions": [
       "台中",
-      "高雄",
-      "一日男友"
+      "高雄"
     ],
-    "is_date_boyfriend": true,
+    "is_date_boyfriend": false,
     "height": 177,
     "weight": 70,
     "age": 25,
@@ -508,37 +508,6 @@ const EMBEDDED_MASTERS = [
     "rating": 9.9,
     "review_count": 35,
     "id": 9
-  },
-  {
-    "name": "LG",
-    "region": "台中",
-    "regions": [
-      "台中"
-    ],
-    "is_date_boyfriend": false,
-    "height": 176,
-    "weight": 74,
-    "age": 26,
-    "title": "台中駐點 · 舒緩芳療男師",
-    "tags": [
-      "陽光親切",
-      "手法純熟",
-      "溫和健談",
-      "台中人氣"
-    ],
-    "bio": "台中地區專屬服務芳療男師 (176cm/74kg)。以溫潤流暢手法搭配特選精油，專業到府與旅館服務，為您舒解整日疲憊。",
-    "avatar": "/static/masters/taichung/LG.webp",
-    "images": [
-      "/static/masters/taichung/LG.webp"
-    ],
-    "specialties": [
-      "指壓油壓雙重手法",
-      "全身深層油推",
-      "肩頸痠痛釋放"
-    ],
-    "rating": 9.9,
-    "review_count": 34,
-    "id": 10
   },
   {
     "name": "Nat",
@@ -932,8 +901,7 @@ const EMBEDDED_MASTERS = [
     "bio": "雙北地區資深男師 (177cm/73kg)。注重女性貴賓私密感受與力道偏好，手法純熟細膩，提供頂級西門工作室與外出到府舒壓體驗。",
     "avatar": "/static/masters/taipei/Jay.webp",
     "images": [
-      "/static/masters/taipei/Jay.webp",
-      "/static/masters/taipei/Jay 2.webp"
+      "/static/masters/taipei/Jay.webp"
     ],
     "specialties": [
       "高級指油壓芳療",
@@ -974,37 +942,6 @@ const EMBEDDED_MASTERS = [
     "rating": 9.9,
     "review_count": 55,
     "id": 24
-  },
-  {
-    "name": "P",
-    "region": "雙北",
-    "regions": [
-      "雙北"
-    ],
-    "is_date_boyfriend": false,
-    "height": 178,
-    "weight": 70,
-    "age": 30,
-    "title": "雙北首席 · 舒緩芳療男師",
-    "tags": [
-      "紳士體貼",
-      "手法細膩",
-      "力道可調",
-      "雙北推薦"
-    ],
-    "bio": "雙北地區資深男師 (178cm/70kg)。注重女性貴賓私密感受與力道偏好，手法純熟細膩，提供頂級西門工作室與外出到府舒壓體驗。",
-    "avatar": "/static/masters/taipei/P.webp",
-    "images": [
-      "/static/masters/taipei/P.webp"
-    ],
-    "specialties": [
-      "高級指油壓芳療",
-      "深層筋膜舒緩",
-      "身體全效油推"
-    ],
-    "rating": 10.0,
-    "review_count": 37,
-    "id": 25
   },
   {
     "name": "R",
@@ -1150,8 +1087,7 @@ const EMBEDDED_MASTERS = [
     "bio": "雙北地區資深男師 (180cm/86kg)。注重女性貴賓私密感受與力道偏好，手法純熟細膩，提供頂級西門工作室與外出到府舒壓體驗。",
     "avatar": "/static/masters/taipei/S_1.webp",
     "images": [
-      "/static/masters/taipei/S_1.webp",
-      "/static/masters/taipei/S_2.webp"
+      "/static/masters/taipei/S_1.webp"
     ],
     "specialties": [
       "高級指油壓芳療",
@@ -1290,19 +1226,18 @@ const EMBEDDED_MASTERS = [
     "name": "TP",
     "region": "高雄",
     "regions": [
-      "高雄",
-      "一日男友"
+      "高雄"
     ],
-    "is_date_boyfriend": true,
+    "is_date_boyfriend": false,
     "height": 180,
     "weight": 80,
     "age": 32,
     "title": "人氣男師 · 高雄駐點",
     "tags": [
-      "一日男友",
       "沉穩紳士",
       "身材結實",
-      "手法細緻"
+      "手法細緻",
+      "高雄人氣"
     ],
     "bio": "身形挺拔勻稱 (180cm/80kg)，性格沉穩紳士。擅長傾聽陪伴、溫潤推拿舒壓，深受女性貴賓高度好評與指名。",
     "avatar": "/static/masters/kaohsiung/TP.webp",
@@ -1310,7 +1245,7 @@ const EMBEDDED_MASTERS = [
       "/static/masters/kaohsiung/TP.webp"
     ],
     "specialties": [
-      "一日男友約會陪伴",
+      "全身經絡油壓芳療",
       "指壓油壓深度放鬆",
       "深層筋膜釋壓"
     ],
@@ -1322,27 +1257,26 @@ const EMBEDDED_MASTERS = [
     "name": "MAX",
     "region": "高雄",
     "regions": [
-      "高雄",
-      "一日男友"
+      "高雄"
     ],
-    "is_date_boyfriend": true,
+    "is_date_boyfriend": false,
     "height": 178,
     "weight": 75,
     "age": 30,
     "title": "人氣男師 · 高雄駐點",
     "tags": [
-      "一日男友",
       "溫柔細膩",
       "帥氣型男",
-      "深層釋壓"
+      "深層釋壓",
+      "高雄人氣"
     ],
-    "bio": "標準修長身形 (178cm/75kg)，性格細膩溫柔。擅長約會伴遊與深層放鬆，營造專屬浪漫舒適時光。",
+    "bio": "標準修長身形 (178cm/75kg)，性格細膩溫柔。擅長全身經絡與深層放鬆，營造專屬浪漫舒適時光。",
     "avatar": "/static/masters/kaohsiung/MAX.webp",
     "images": [
       "/static/masters/kaohsiung/MAX.webp"
     ],
     "specialties": [
-      "一日男友約會陪伴",
+      "全身經絡油壓芳療",
       "深層筋膜釋壓",
       "精油舒壓"
     ],
@@ -1354,19 +1288,18 @@ const EMBEDDED_MASTERS = [
     "name": "TOP",
     "region": "高雄",
     "regions": [
-      "高雄",
-      "一日男友"
+      "高雄"
     ],
-    "is_date_boyfriend": true,
+    "is_date_boyfriend": false,
     "height": 179,
     "weight": 78,
     "age": 32,
     "title": "人氣男師 · 高雄駐點",
     "tags": [
-      "一日男友",
       "陽光健美",
       "運動筋膜",
-      "專業舒壓"
+      "專業舒壓",
+      "高雄人氣"
     ],
     "bio": "健美結實身材 (179cm/78kg)，陽光成熟魅力。手法剛柔並濟，擅長運動釋壓與貼心陪伴。",
     "avatar": "/static/masters/kaohsiung/TOP.webp",
@@ -1374,7 +1307,7 @@ const EMBEDDED_MASTERS = [
       "/static/masters/kaohsiung/TOP.webp"
     ],
     "specialties": [
-      "一日男友約會陪伴",
+      "全身經絡油壓芳療",
       "運動深層指壓",
       "精油放鬆"
     ],
@@ -1386,19 +1319,18 @@ const EMBEDDED_MASTERS = [
     "name": "QQ",
     "region": "高雄",
     "regions": [
-      "高雄",
-      "一日男友"
+      "高雄"
     ],
-    "is_date_boyfriend": true,
+    "is_date_boyfriend": false,
     "height": 185,
     "weight": 78,
     "age": 24,
     "title": "人氣男師 · 高雄駐點",
     "tags": [
-      "一日男友",
       "高挑帥哥",
       "陽光親切",
-      "溫柔貼心"
+      "溫柔貼心",
+      "高雄人氣"
     ],
     "bio": "高挑挺拔陽光身形 (185cm/78kg)，性格親切開朗。擅長溫柔陪伴與經絡放鬆，深受貴賓青睞。",
     "avatar": "/static/masters/kaohsiung/QQ.webp",
@@ -1406,7 +1338,7 @@ const EMBEDDED_MASTERS = [
       "/static/masters/kaohsiung/QQ.webp"
     ],
     "specialties": [
-      "一日男友約會陪伴",
+      "全身經絡油壓芳療",
       "經絡油壓舒緩",
       "溫柔陪伴"
     ],
