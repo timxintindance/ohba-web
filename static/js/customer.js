@@ -221,7 +221,7 @@ function renderServices() {
   });
 }
 
-// 🌸 41 位精選師傅完整名冊內嵌備援 (確保 0 延遲、永不空白)
+// 🌸 40 位精選師傅完整名冊內嵌備援 (確保 0 延遲、永不空白)
 const EMBEDDED_MASTERS = [
   {
     "name": "Calvin",
@@ -288,39 +288,6 @@ const EMBEDDED_MASTERS = [
     "rating": 10.0,
     "review_count": 45,
     "id": 2
-  },
-  {
-    "name": "Finn",
-    "region": "雙北 / 一日男友",
-    "regions": [
-      "雙北",
-      "一日男友"
-    ],
-    "is_date_boyfriend": true,
-    "height": 182,
-    "weight": 70,
-    "age": 34,
-    "title": "人氣男師 · 一日男友",
-    "tags": [
-      "一日男友首選",
-      "體貼暖心",
-      "聊天舒服",
-      "相處有趣"
-    ],
-    "bio": "身形標準 (182cm/70kg)，性格細膩紳士。擅長傾聽陪伴、約會伴遊與溫柔舒壓，深受女性貴賓高度好評與指名。",
-    "avatar": "/static/masters/date_club/Finn.webp",
-    "images": [
-      "/static/masters/date_club/Finn.webp",
-      "/static/masters/taipei/Finn.webp"
-    ],
-    "specialties": [
-      "一日男友約會陪伴",
-      "指壓油壓深度放鬆",
-      "深層筋膜釋壓"
-    ],
-    "rating": 10.0,
-    "review_count": 40,
-    "id": 3
   },
   {
     "name": "Tyler",
