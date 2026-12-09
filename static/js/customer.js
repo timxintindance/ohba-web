@@ -221,7 +221,7 @@ function renderServices() {
   });
 }
 
-// 🌸 43 位精選師傅完整名冊內嵌備援 (確保 0 延遲、永不空白)
+// 🌸 42 位精選師傅完整名冊內嵌備援 (確保 0 延遲、永不空白)
 const EMBEDDED_MASTERS = [
   {
     "name": "Ace",
@@ -1458,37 +1458,6 @@ const EMBEDDED_MASTERS = [
     "rating": 9.9,
     "review_count": 30,
     "id": 39
-  },
-  {
-    "name": "TOP",
-    "region": "高雄",
-    "regions": [
-      "高雄"
-    ],
-    "is_date_boyfriend": false,
-    "height": 179,
-    "weight": 78,
-    "age": 32,
-    "title": "人氣男師 · 高雄駐點",
-    "tags": [
-      "陽光健美",
-      "運動筋膜",
-      "專業舒壓",
-      "高雄人氣"
-    ],
-    "bio": "健美結實身材 (179cm/78kg)，陽光成熟魅力。手法剛柔並濟，擅長運動釋壓與貼心陪伴。",
-    "avatar": "/static/masters/kaohsiung/TOP.webp?v=2",
-    "images": [
-      "/static/masters/kaohsiung/TOP.webp?v=2"
-    ],
-    "specialties": [
-      "全身經絡油壓芳療",
-      "運動深層指壓",
-      "精油放鬆"
-    ],
-    "rating": 10.0,
-    "review_count": 35,
-    "id": 38
   },
   {
     "name": "TP",
