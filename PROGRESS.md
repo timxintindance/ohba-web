@@ -55,6 +55,12 @@ Opa-line-ai-bot-web/
 
 > **填寫規範**：請每次完成任務後，將最新的一筆日誌加在**本區塊的最上方**。
 
+### [2026-12-09 20:47] - 師傅列表與下拉選單改為「地區優先、同區字母 A-Z」排序 (v=8.8)
+- **操作者**：Antigravity (電腦端)
+- **本次改動內容**：
+  1. 將 `data/masters_profile.json` 與 `static/js/customer.js` (`EMBEDDED_MASTERS`) 全面改為依地區優先（`雙北` → `台中` → `高雄` → `一日男友`），同地區內依英文字母 A–Z（不分大小寫）排序。
+  2. 在 `static/js/customer.js` 加入動態排序機制（`sortMastersByRegionAndName`），確保「全部師傅」、各分區頁籤與預約下拉選單皆嚴格維持字母排序，並更新快取版本至 `customer.js?v=8.8`。
+
 ### [2026-12-09 20:42] - 雙北名冊新增三位師傅 Chou、Terry、Tree (v=8.7)
 - **操作者**：Antigravity (電腦端)
 - **本次改動內容**：
