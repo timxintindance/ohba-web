@@ -221,7 +221,7 @@ function renderServices() {
   });
 }
 
-// 🌸 42 位精選師傅完整名冊內嵌備援 (確保 0 延遲、永不空白)
+// 🌸 43 位精選師傅完整名冊內嵌備援 (確保 0 延遲、永不空白)
 const EMBEDDED_MASTERS = [
   {
     "name": "Ace",
@@ -657,6 +657,37 @@ const EMBEDDED_MASTERS = [
     ],
     "rating": 10.0,
     "review_count": 35
+  },
+  {
+    "name": "Kenneth",
+    "region": "雙北",
+    "regions": [
+      "雙北"
+    ],
+    "is_date_boyfriend": false,
+    "height": 173,
+    "weight": 60,
+    "age": 24,
+    "title": "雙北特約 · 專業芳療師",
+    "tags": [
+      "紳士體貼",
+      "手法細膩",
+      "力道可調",
+      "雙北推薦"
+    ],
+    "bio": "身形勻稱修長 (173cm/60kg)，性格溫和紳士。專精女性芳療舒壓與深層筋膜放鬆，手法沉穩細膩，提供頂級西門工作室與外出到府舒壓體驗。",
+    "avatar": "/static/masters/taipei/Kenneth.webp",
+    "images": [
+      "/static/masters/taipei/Kenneth.webp"
+    ],
+    "specialties": [
+      "高級指油壓芳療",
+      "深層筋膜舒緩",
+      "身體全效油推"
+    ],
+    "rating": 10.0,
+    "review_count": 35,
+    "id": 48
   },
   {
     "name": "Kevin",

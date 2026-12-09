@@ -55,6 +55,12 @@ Opa-line-ai-bot-web/
 
 > **填寫規範**：請每次完成任務後，將最新的一筆日誌加在**本區塊的最上方**。
 
+### [2026-12-09 23:11] - 雙北名冊新增師傅 Kenneth (v=8.12)
+- **操作者**：Antigravity (電腦端)
+- **本次改動內容**：
+  1. 新增雙北師傅 `Kenneth` (`173cm / 60kg / 24歲`)，同步轉檔 `static/masters/taipei/Kenneth.jpg` 與 `Kenneth.webp`。
+  2. 依「地區優先、同區字母 A–Z」排序更新 `data/masters_profile.json`、`static/js/customer.js` (`EMBEDDED_MASTERS` 共 43 筆)、`data/reviews.json` 與 `index.html` (`customer.js?v=8.12`)；目前雙北 32 位、台中 7 位、高雄 4 位、一日男友 4 位。
+
 ### [2026-12-09 23:05] - 更新雙北師傅 Kevin 形象照 (v=8.11)
 - **操作者**：Antigravity (電腦端)
 - **本次改動內容**：
