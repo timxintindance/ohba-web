@@ -55,6 +55,12 @@ Opa-line-ai-bot-web/
 
 > **填寫規範**：請每次完成任務後，將最新的一筆日誌加在**本區塊的最上方**。
 
+### [2026-12-09 21:56] - 更新高雄師傅 TOP 形象照 (v=8.9)
+- **操作者**：Antigravity (電腦端)
+- **本次改動內容**：
+  1. 依新提供圖片替換 `static/masters/kaohsiung/TOP.jpg` 並重新編碼 `TOP.webp`（加上 `?v=2` 破除瀏覽器圖片快取）。
+  2. 同步更新 `data/masters_profile.json`、`static/js/customer.js` (`EMBEDDED_MASTERS`) 與 `index.html` (`customer.js?v=8.9`)。
+
 ### [2026-12-09 20:47] - 師傅列表與下拉選單改為「地區優先、同區字母 A-Z」排序 (v=8.8)
 - **操作者**：Antigravity (電腦端)
 - **本次改動內容**：

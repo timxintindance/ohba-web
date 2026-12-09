@@ -1477,9 +1477,9 @@ const EMBEDDED_MASTERS = [
       "高雄人氣"
     ],
     "bio": "健美結實身材 (179cm/78kg)，陽光成熟魅力。手法剛柔並濟，擅長運動釋壓與貼心陪伴。",
-    "avatar": "/static/masters/kaohsiung/TOP.webp",
+    "avatar": "/static/masters/kaohsiung/TOP.webp?v=2",
     "images": [
-      "/static/masters/kaohsiung/TOP.webp"
+      "/static/masters/kaohsiung/TOP.webp?v=2"
     ],
     "specialties": [
       "全身經絡油壓芳療",
