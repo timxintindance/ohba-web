@@ -55,6 +55,12 @@ Opa-line-ai-bot-web/
 
 > **填寫規範**：請每次完成任務後，將最新的一筆日誌加在**本區塊的最上方**。
 
+### [2026-12-09 20:42] - 雙北名冊新增三位師傅 Chou、Terry、Tree (v=8.7)
+- **操作者**：Antigravity (電腦端)
+- **本次改動內容**：
+  1. 依雲端 `I:\我的雲端硬碟\客戶端\女客\歐爸-台北舒緩按摩師傅` 新增三位雙北師傅：`Chou` (183/70/21)、`Terry` (183/77/30)、`Tree` (175/70/30)，同步轉檔 `.jpg` / `.webp` 圖片至 `static/masters/taipei/`。
+  2. 同步更新 `data/masters_profile.json`、`static/js/customer.js` (`EMBEDDED_MASTERS` 共 43 筆)、`data/reviews.json` 與 `index.html` (`customer.js?v=8.7`)；目前雙北 31 位、台中 7 位、高雄 5 位、一日男友 4 位。
+
 ### [2026-12-04 09:59] - 官網下架師傅 Finn (v=8.6)
 - **操作者**：Antigravity (電腦端)
 - **本次改動內容**：
