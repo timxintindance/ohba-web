@@ -676,9 +676,9 @@ const EMBEDDED_MASTERS = [
       "雙北推薦"
     ],
     "bio": "雙北地區資深男師 (175cm/66kg)。注重女性貴賓私密感受與力道偏好，手法純熟細膩，提供頂級西門工作室與外出到府舒壓體驗。",
-    "avatar": "/static/masters/taipei/Kevin.webp",
+    "avatar": "/static/masters/taipei/Kevin.webp?v=2",
     "images": [
-      "/static/masters/taipei/Kevin.webp"
+      "/static/masters/taipei/Kevin.webp?v=2"
     ],
     "specialties": [
       "高級指油壓芳療",

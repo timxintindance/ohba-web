@@ -55,6 +55,12 @@ Opa-line-ai-bot-web/
 
 > **填寫規範**：請每次完成任務後，將最新的一筆日誌加在**本區塊的最上方**。
 
+### [2026-12-09 23:05] - 更新雙北師傅 Kevin 形象照 (v=8.11)
+- **操作者**：Antigravity (電腦端)
+- **本次改動內容**：
+  1. 依新提供圖片替換 `static/masters/taipei/Kevin.jpg` 並重新編碼 `Kevin.webp`（加上 `?v=2` 破除瀏覽器圖片快取，身材數據維持 175cm / 66kg / 23歲）。
+  2. 同步更新 `data/masters_profile.json`、`static/js/customer.js` (`EMBEDDED_MASTERS`) 與 `index.html` (`customer.js?v=8.11`)。
+
 ### [2026-12-09 22:42] - 官網下架高雄師傅 TOP (v=8.10)
 - **操作者**：Antigravity (電腦端)
 - **本次改動內容**：
