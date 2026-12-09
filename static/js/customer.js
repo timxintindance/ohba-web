@@ -224,15 +224,15 @@ function renderServices() {
 // 🌸 43 位精選師傅完整名冊內嵌備援 (確保 0 延遲、永不空白)
 const EMBEDDED_MASTERS = [
   {
-    "name": "Ace",
+    "name": "ICE",
     "region": "雙北",
     "regions": [
       "雙北"
     ],
     "is_date_boyfriend": false,
-    "height": 175,
-    "weight": 65,
-    "age": 32,
+    "height": 191,
+    "weight": 81,
+    "age": 28,
     "title": "雙北首席 · 舒緩芳療男師",
     "tags": [
       "紳士體貼",
@@ -240,10 +240,10 @@ const EMBEDDED_MASTERS = [
       "力道可調",
       "雙北推薦"
     ],
-    "bio": "雙北地區資深男師 (175cm/65kg)。注重女性貴賓私密感受與力道偏好，手法純熟細膩，提供頂級西門工作室與外出到府舒壓體驗。",
-    "avatar": "/static/masters/taipei/Ace.webp",
+    "bio": "雙北地區資深男師 (191cm/81kg)。注重女性貴賓私密感受與力道偏好，手法純熟細膩，提供頂級西門工作室與外出到府舒壓體驗。",
+    "avatar": "/static/masters/taipei/ICE.webp",
     "images": [
-      "/static/masters/taipei/Ace.webp"
+      "/static/masters/taipei/ICE.webp"
     ],
     "specialties": [
       "高級指油壓芳療",
@@ -251,70 +251,41 @@ const EMBEDDED_MASTERS = [
       "身體全效油推"
     ],
     "rating": 10.0,
-    "review_count": 39,
-    "id": 15
+    "review_count": 35,
+    "id": 20,
+    "popularity_score": 12.0
   },
   {
-    "name": "Allen",
+    "name": "Sunny",
     "region": "雙北",
     "regions": [
       "雙北"
     ],
     "is_date_boyfriend": false,
-    "height": 174,
-    "weight": 70,
-    "age": 30,
-    "title": "雙北特約 · 專業芳療師",
+    "height": 182,
+    "weight": 87,
+    "age": 27,
+    "title": "雙北首席 · 舒緩芳療男師",
     "tags": [
-      "陽光溫暖",
-      "手法細緻",
-      "親切健談",
-      "雙北特約"
+      "紳士體貼",
+      "手法細膩",
+      "力道可調",
+      "雙北推薦"
     ],
-    "bio": "身形標準 (174cm/70kg)，性格溫和親切。專精女性芳療舒壓與深層筋膜放鬆，手法沉穩細膩，備受女性貴賓喜愛。",
-    "avatar": "/static/masters/taipei/Allen.webp",
+    "bio": "雙北地區資深男師 (182cm/87kg)。注重女性貴賓私密感受與力道偏好，手法純熟細膩，提供頂級西門工作室與外出到府舒壓體驗。",
+    "avatar": "/static/masters/taipei/Sunny.webp",
     "images": [
-      "/static/masters/taipei/Allen.webp"
+      "/static/masters/taipei/Sunny.webp"
     ],
     "specialties": [
-      "深層精油SPA",
-      "全身筋膜放鬆",
-      "肩頸痠痛釋放"
+      "高級指油壓芳療",
+      "深層筋膜舒緩",
+      "身體全效油推"
     ],
     "rating": 9.9,
-    "review_count": 35,
-    "id": 44
-  },
-  {
-    "name": "Bryant",
-    "region": "雙北",
-    "regions": [
-      "雙北"
-    ],
-    "is_date_boyfriend": false,
-    "height": 180,
-    "weight": 74,
-    "age": 26,
-    "title": "雙北首席 · 舒緩芳療男師",
-    "tags": [
-      "紳士體貼",
-      "手法細膩",
-      "力道可調",
-      "雙北推薦"
-    ],
-    "bio": "雙北地區資深男師 (180cm/74kg)。注重女性貴賓私密感受與力道偏好，手法純熟細膩，提供頂級西門工作室與外出到府舒壓體驗。",
-    "avatar": "/static/masters/taipei/Bryant.webp",
-    "images": [
-      "/static/masters/taipei/Bryant.webp"
-    ],
-    "specialties": [
-      "高級指油壓芳療",
-      "深層筋膜舒緩",
-      "身體全效油推"
-    ],
-    "rating": 10.0,
-    "review_count": 33,
-    "id": 16
+    "review_count": 34,
+    "id": 32,
+    "popularity_score": 10.0
   },
   {
     "name": "Calvin",
@@ -347,113 +318,19 @@ const EMBEDDED_MASTERS = [
     ],
     "rating": 10.0,
     "review_count": 46,
-    "id": 1
+    "id": 1,
+    "popularity_score": 8.0
   },
   {
-    "name": "Charles",
+    "name": "Wayne",
     "region": "雙北",
     "regions": [
       "雙北"
     ],
     "is_date_boyfriend": false,
-    "height": 179,
-    "weight": 77,
-    "age": 26,
-    "title": "雙北首席 · 舒緩芳療男師",
-    "tags": [
-      "紳士體貼",
-      "手法細膩",
-      "力道可調",
-      "雙北推薦"
-    ],
-    "bio": "雙北地區資深男師 (179cm/77kg)。注重女性貴賓私密感受與力道偏好，手法純熟細膩，提供頂級西門工作室與外出到府舒壓體驗。",
-    "avatar": "/static/masters/taipei/Charles.webp",
-    "images": [
-      "/static/masters/taipei/Charles.webp"
-    ],
-    "specialties": [
-      "高級指油壓芳療",
-      "深層筋膜舒緩",
-      "身體全效油推"
-    ],
-    "rating": 10.0,
-    "review_count": 33,
-    "id": 17
-  },
-  {
-    "name": "Chou",
-    "region": "雙北",
-    "regions": [
-      "雙北"
-    ],
-    "is_date_boyfriend": false,
-    "height": 183,
-    "weight": 70,
-    "age": 21,
-    "title": "雙北特約 · 專業芳療師",
-    "tags": [
-      "紳士體貼",
-      "手法細膩",
-      "力道可調",
-      "雙北推薦"
-    ],
-    "bio": "身形挺拔 (183cm/70kg)，性格溫和紳士。專精女性芳療舒壓與深層筋膜放鬆，手法沉穩細膩，提供頂級西門工作室與外出到府舒壓體驗。",
-    "avatar": "/static/masters/taipei/Chou.webp",
-    "images": [
-      "/static/masters/taipei/Chou.webp"
-    ],
-    "specialties": [
-      "高級指油壓芳療",
-      "深層筋膜舒緩",
-      "身體全效油推"
-    ],
-    "rating": 10.0,
-    "review_count": 35,
-    "id": 45
-  },
-  {
-    "name": "Circle",
-    "region": "雙北 / 一日男友",
-    "regions": [
-      "雙北",
-      "一日男友"
-    ],
-    "is_date_boyfriend": true,
     "height": 177,
-    "weight": 75,
-    "age": 24,
-    "title": "人氣男師 · 一日男友",
-    "tags": [
-      "一日男友首選",
-      "熱心助人",
-      "耐心傾聽",
-      "活潑開朗"
-    ],
-    "bio": "身形標準 (177cm/75kg)，性格細膩紳士。擅長傾聽陪伴、約會伴遊與溫柔舒壓，深受女性貴賓高度好評與指名。",
-    "avatar": "/static/masters/date_club/Circle.webp",
-    "images": [
-      "/static/masters/date_club/Circle.webp",
-      "/static/masters/taipei/Circle.webp"
-    ],
-    "specialties": [
-      "一日男友約會陪伴",
-      "指壓油壓深度放鬆",
-      "深層筋膜釋壓"
-    ],
-    "rating": 10.0,
-    "review_count": 45,
-    "id": 2
-  },
-  {
-    "name": "Eric",
-    "region": "雙北",
-    "regions": [
-      "雙北"
-    ],
-    "is_date_boyfriend": false,
-    "height": 175,
-    "weight": 75,
-    "age": 35,
+    "weight": 68,
+    "age": 21,
     "title": "雙北首席 · 舒緩芳療男師",
     "tags": [
       "紳士體貼",
@@ -461,382 +338,20 @@ const EMBEDDED_MASTERS = [
       "力道可調",
       "雙北推薦"
     ],
-    "bio": "雙北地區資深男師 (175cm/75kg)。注重女性貴賓私密感受與力道偏好，手法純熟細膩，提供頂級西門工作室與外出到府舒壓體驗。",
-    "avatar": "/static/masters/taipei/Eric.webp",
+    "bio": "雙北地區資深男師 (177cm/68kg)。注重女性貴賓私密感受與力道偏好，手法純熟細膩，提供頂級西門工作室與外出到府舒壓體驗。",
+    "avatar": "/static/masters/taipei/Wayne.webp",
     "images": [
-      "/static/masters/taipei/Eric.webp"
+      "/static/masters/taipei/Wayne.webp"
     ],
     "specialties": [
       "高級指油壓芳療",
       "深層筋膜舒緩",
       "身體全效油推"
     ],
-    "rating": 9.9,
+    "rating": 10.0,
     "review_count": 42,
-    "id": 18
-  },
-  {
-    "name": "Ethan",
-    "region": "雙北",
-    "regions": [
-      "雙北"
-    ],
-    "is_date_boyfriend": false,
-    "height": 175,
-    "weight": 66,
-    "age": 26,
-    "title": "雙北首席 · 舒緩芳療男師",
-    "tags": [
-      "紳士體貼",
-      "手法細膩",
-      "力道可調",
-      "雙北推薦"
-    ],
-    "bio": "雙北地區資深男師 (175cm/66kg)。注重女性貴賓私密感受與力道偏好，手法純熟細膩，提供頂級西門工作室與外出到府舒壓體驗。",
-    "avatar": "/static/masters/taipei/Ethan.webp",
-    "images": [
-      "/static/masters/taipei/Ethan.webp"
-    ],
-    "specialties": [
-      "高級指油壓芳療",
-      "深層筋膜舒緩",
-      "身體全效油推"
-    ],
-    "rating": 10.0,
-    "review_count": 33,
-    "id": 19
-  },
-  {
-    "name": "ICE",
-    "region": "雙北",
-    "regions": [
-      "雙北"
-    ],
-    "is_date_boyfriend": false,
-    "height": 191,
-    "weight": 81,
-    "age": 28,
-    "title": "雙北首席 · 舒緩芳療男師",
-    "tags": [
-      "紳士體貼",
-      "手法細膩",
-      "力道可調",
-      "雙北推薦"
-    ],
-    "bio": "雙北地區資深男師 (191cm/81kg)。注重女性貴賓私密感受與力道偏好，手法純熟細膩，提供頂級西門工作室與外出到府舒壓體驗。",
-    "avatar": "/static/masters/taipei/ICE.webp",
-    "images": [
-      "/static/masters/taipei/ICE.webp"
-    ],
-    "specialties": [
-      "高級指油壓芳療",
-      "深層筋膜舒緩",
-      "身體全效油推"
-    ],
-    "rating": 10.0,
-    "review_count": 35,
-    "id": 20
-  },
-  {
-    "name": "J",
-    "region": "雙北",
-    "regions": [
-      "雙北"
-    ],
-    "is_date_boyfriend": false,
-    "height": 175,
-    "weight": 63,
-    "age": 33,
-    "title": "雙北首席 · 舒緩芳療男師",
-    "tags": [
-      "紳士體貼",
-      "手法細膩",
-      "力道可調",
-      "雙北推薦"
-    ],
-    "bio": "雙北地區資深男師 (175cm/63kg)。注重女性貴賓私密感受與力道偏好，手法純熟細膩，提供頂級西門工作室與外出到府舒壓體驗。",
-    "avatar": "/static/masters/taipei/J.webp",
-    "images": [
-      "/static/masters/taipei/J.webp"
-    ],
-    "specialties": [
-      "高級指油壓芳療",
-      "深層筋膜舒緩",
-      "身體全效油推"
-    ],
-    "rating": 9.9,
-    "review_count": 40,
-    "id": 21
-  },
-  {
-    "name": "Jax",
-    "region": "雙北",
-    "regions": [
-      "雙北"
-    ],
-    "is_date_boyfriend": false,
-    "height": 172,
-    "weight": 56,
-    "age": 26,
-    "title": "雙北首席 · 舒緩芳療男師",
-    "tags": [
-      "紳士體貼",
-      "手法細膩",
-      "力道可調",
-      "雙北推薦"
-    ],
-    "bio": "雙北地區資深男師 (172cm/56kg)。注重女性貴賓私密感受與力道偏好，手法純熟細膩，提供頂級西門工作室與外出到府舒壓體驗。",
-    "avatar": "/static/masters/taipei/Jax.webp",
-    "images": [
-      "/static/masters/taipei/Jax.webp"
-    ],
-    "specialties": [
-      "高級指油壓芳療",
-      "深層筋膜舒緩",
-      "身體全效油推"
-    ],
-    "rating": 10.0,
-    "review_count": 33,
-    "id": 22
-  },
-  {
-    "name": "Jay",
-    "region": "雙北",
-    "regions": [
-      "雙北"
-    ],
-    "is_date_boyfriend": false,
-    "height": 175,
-    "weight": 73,
-    "age": 29,
-    "title": "雙北首席 · 舒緩芳療男師",
-    "tags": [
-      "紳士體貼",
-      "手法細膩",
-      "力道可調",
-      "雙北推薦"
-    ],
-    "bio": "雙北地區資深男師 (177cm/73kg)。注重女性貴賓私密感受與力道偏好，手法純熟細膩，提供頂級西門工作室與外出到府舒壓體驗。",
-    "avatar": "/static/masters/taipei/Jay.webp",
-    "images": [
-      "/static/masters/taipei/Jay.webp"
-    ],
-    "specialties": [
-      "高級指油壓芳療",
-      "深層筋膜舒緩",
-      "身體全效油推"
-    ],
-    "rating": 9.9,
-    "review_count": 36,
-    "id": 23
-  },
-  {
-    "id": 40,
-    "name": "Justin",
-    "region": "雙北",
-    "regions": [
-      "雙北"
-    ],
-    "is_date_boyfriend": false,
-    "height": 172,
-    "weight": 63,
-    "age": 28,
-    "title": "專屬芳療師",
-    "tags": [
-      "陽光健美",
-      "深層放鬆"
-    ],
-    "bio": "",
-    "avatar": "/static/masters/taipei/Justin.webp",
-    "images": [
-      "/static/masters/taipei/Justin.webp"
-    ],
-    "specialties": [
-      "油壓舒壓",
-      "指壓放鬆"
-    ],
-    "rating": 10.0,
-    "review_count": 35
-  },
-  {
-    "name": "Kenneth",
-    "region": "雙北",
-    "regions": [
-      "雙北"
-    ],
-    "is_date_boyfriend": false,
-    "height": 173,
-    "weight": 60,
-    "age": 24,
-    "title": "雙北特約 · 專業芳療師",
-    "tags": [
-      "紳士體貼",
-      "手法細膩",
-      "力道可調",
-      "雙北推薦"
-    ],
-    "bio": "身形勻稱修長 (173cm/60kg)，性格溫和紳士。專精女性芳療舒壓與深層筋膜放鬆，手法沉穩細膩，提供頂級西門工作室與外出到府舒壓體驗。",
-    "avatar": "/static/masters/taipei/Kenneth.webp",
-    "images": [
-      "/static/masters/taipei/Kenneth.webp"
-    ],
-    "specialties": [
-      "高級指油壓芳療",
-      "深層筋膜舒緩",
-      "身體全效油推"
-    ],
-    "rating": 10.0,
-    "review_count": 35,
-    "id": 48
-  },
-  {
-    "name": "Kevin",
-    "region": "雙北",
-    "regions": [
-      "雙北"
-    ],
-    "is_date_boyfriend": false,
-    "height": 175,
-    "weight": 66,
-    "age": 23,
-    "title": "雙北首席 · 舒緩芳療男師",
-    "tags": [
-      "紳士體貼",
-      "手法細膩",
-      "力道可調",
-      "雙北推薦"
-    ],
-    "bio": "雙北地區資深男師 (175cm/66kg)。注重女性貴賓私密感受與力道偏好，手法純熟細膩，提供頂級西門工作室與外出到府舒壓體驗。",
-    "avatar": "/static/masters/taipei/Kevin.webp?v=2",
-    "images": [
-      "/static/masters/taipei/Kevin.webp?v=2"
-    ],
-    "specialties": [
-      "高級指油壓芳療",
-      "深層筋膜舒緩",
-      "身體全效油推"
-    ],
-    "rating": 9.9,
-    "review_count": 55,
-    "id": 24
-  },
-  {
-    "id": 41,
-    "name": "Lin",
-    "region": "雙北",
-    "regions": [
-      "雙北"
-    ],
-    "is_date_boyfriend": false,
-    "height": 175,
-    "weight": 63,
-    "age": 27,
-    "title": "專屬芳療師",
-    "tags": [
-      "溫柔細膩",
-      "親切體貼"
-    ],
-    "bio": "",
-    "avatar": "/static/masters/taipei/Lin.webp",
-    "images": [
-      "/static/masters/taipei/Lin.webp"
-    ],
-    "specialties": [
-      "油壓舒壓",
-      "指壓放鬆"
-    ],
-    "rating": 10.0,
-    "review_count": 32
-  },
-  {
-    "id": 42,
-    "name": "Luc",
-    "region": "雙北",
-    "regions": [
-      "雙北"
-    ],
-    "is_date_boyfriend": false,
-    "height": 185,
-    "weight": 75,
-    "age": 35,
-    "title": "專屬芳療師",
-    "tags": [
-      "肌肉健美",
-      "深層指壓"
-    ],
-    "bio": "",
-    "avatar": "/static/masters/taipei/Luc.webp",
-    "images": [
-      "/static/masters/taipei/Luc.webp"
-    ],
-    "specialties": [
-      "油壓舒壓",
-      "指壓放鬆"
-    ],
-    "rating": 10.0,
-    "review_count": 38
-  },
-  {
-    "name": "R",
-    "region": "雙北",
-    "regions": [
-      "雙北"
-    ],
-    "is_date_boyfriend": false,
-    "height": 188,
-    "weight": 86,
-    "age": 30,
-    "title": "雙北首席 · 舒緩芳療男師",
-    "tags": [
-      "紳士體貼",
-      "手法細膩",
-      "力道可調",
-      "雙北推薦"
-    ],
-    "bio": "雙北地區資深男師 (188cm/86kg)。注重女性貴賓私密感受與力道偏好，手法純熟細膩，提供頂級西門工作室與外出到府舒壓體驗。",
-    "avatar": "/static/masters/taipei/R.webp",
-    "images": [
-      "/static/masters/taipei/R.webp"
-    ],
-    "specialties": [
-      "高級指油壓芳療",
-      "深層筋膜舒緩",
-      "身體全效油推"
-    ],
-    "rating": 10.0,
-    "review_count": 37,
-    "id": 26
-  },
-  {
-    "name": "Rex",
-    "region": "雙北",
-    "regions": [
-      "雙北"
-    ],
-    "is_date_boyfriend": false,
-    "height": 180,
-    "weight": 75,
-    "age": 28,
-    "title": "雙北首席 · 舒緩芳療男師",
-    "tags": [
-      "紳士體貼",
-      "手法細膩",
-      "力道可調",
-      "雙北推薦"
-    ],
-    "bio": "雙北地區資深男師 (180cm/75kg)。注重女性貴賓私密感受與力道偏好，手法純熟細膩，提供頂級西門工作室與外出到府舒壓體驗。",
-    "avatar": "/static/masters/taipei/Rex.webp",
-    "images": [
-      "/static/masters/taipei/Rex.webp"
-    ],
-    "specialties": [
-      "高級指油壓芳療",
-      "深層筋膜舒緩",
-      "身體全效油推"
-    ],
-    "rating": 10.0,
-    "review_count": 35,
-    "id": 29
+    "id": 6,
+    "popularity_score": 6.0
   },
   {
     "name": "RJ",
@@ -867,221 +382,8 @@ const EMBEDDED_MASTERS = [
     ],
     "rating": 9.9,
     "review_count": 38,
-    "id": 27
-  },
-  {
-    "name": "Ryan",
-    "region": "雙北",
-    "regions": [
-      "雙北"
-    ],
-    "is_date_boyfriend": false,
-    "height": 182,
-    "weight": 80,
-    "age": 34,
-    "title": "雙北首席 · 舒緩芳療男師",
-    "tags": [
-      "紳士體貼",
-      "手法細膩",
-      "力道可調",
-      "雙北推薦"
-    ],
-    "bio": "雙北地區資深男師 (182cm/80kg)。注重女性貴賓私密感受與力道偏好，手法純熟細膩，提供頂級西門工作室與外出到府舒壓體驗。",
-    "avatar": "/static/masters/taipei/Ryan.webp",
-    "images": [
-      "/static/masters/taipei/Ryan.webp"
-    ],
-    "specialties": [
-      "高級指油壓芳療",
-      "深層筋膜舒緩",
-      "身體全效油推"
-    ],
-    "rating": 10.0,
-    "review_count": 41,
-    "id": 30
-  },
-  {
-    "name": "S",
-    "region": "雙北",
-    "regions": [
-      "雙北"
-    ],
-    "is_date_boyfriend": false,
-    "height": 180,
-    "weight": 86,
-    "age": 27,
-    "title": "雙北首席 · 舒緩芳療男師",
-    "tags": [
-      "紳士體貼",
-      "手法細膩",
-      "力道可調",
-      "雙北推薦"
-    ],
-    "bio": "雙北地區資深男師 (180cm/86kg)。注重女性貴賓私密感受與力道偏好，手法純熟細膩，提供頂級西門工作室與外出到府舒壓體驗。",
-    "avatar": "/static/masters/taipei/S_1.webp",
-    "images": [
-      "/static/masters/taipei/S_1.webp"
-    ],
-    "specialties": [
-      "高級指油壓芳療",
-      "深層筋膜舒緩",
-      "身體全效油推"
-    ],
-    "rating": 9.9,
-    "review_count": 34,
-    "id": 31
-  },
-  {
-    "id": 43,
-    "name": "Scott",
-    "region": "雙北",
-    "regions": [
-      "雙北"
-    ],
-    "is_date_boyfriend": false,
-    "height": 179,
-    "weight": 76,
-    "age": 27,
-    "title": "專屬芳療師",
-    "tags": [
-      "陽光帥氣",
-      "手法細緻"
-    ],
-    "bio": "",
-    "avatar": "/static/masters/taipei/Scott.webp",
-    "images": [
-      "/static/masters/taipei/Scott.webp"
-    ],
-    "specialties": [
-      "油壓舒壓",
-      "指壓放鬆"
-    ],
-    "rating": 10.0,
-    "review_count": 30
-  },
-  {
-    "name": "Sunny",
-    "region": "雙北",
-    "regions": [
-      "雙北"
-    ],
-    "is_date_boyfriend": false,
-    "height": 182,
-    "weight": 87,
-    "age": 27,
-    "title": "雙北首席 · 舒緩芳療男師",
-    "tags": [
-      "紳士體貼",
-      "手法細膩",
-      "力道可調",
-      "雙北推薦"
-    ],
-    "bio": "雙北地區資深男師 (182cm/87kg)。注重女性貴賓私密感受與力道偏好，手法純熟細膩，提供頂級西門工作室與外出到府舒壓體驗。",
-    "avatar": "/static/masters/taipei/Sunny.webp",
-    "images": [
-      "/static/masters/taipei/Sunny.webp"
-    ],
-    "specialties": [
-      "高級指油壓芳療",
-      "深層筋膜舒緩",
-      "身體全效油推"
-    ],
-    "rating": 9.9,
-    "review_count": 34,
-    "id": 32
-  },
-  {
-    "name": "Taeyang",
-    "region": "雙北",
-    "regions": [
-      "雙北"
-    ],
-    "is_date_boyfriend": false,
-    "height": 175,
-    "weight": 73,
-    "age": 27,
-    "title": "雙北首席 · 舒緩芳療男師",
-    "tags": [
-      "紳士體貼",
-      "手法細膩",
-      "力道可調",
-      "雙北推薦"
-    ],
-    "bio": "雙北地區資深男師 (175cm/73kg)。注重女性貴賓私密感受與力道偏好，手法純熟細膩，提供頂級西門工作室與外出到府舒壓體驗。",
-    "avatar": "/static/masters/taipei/Taeyang.webp",
-    "images": [
-      "/static/masters/taipei/Taeyang.webp"
-    ],
-    "specialties": [
-      "高級指油壓芳療",
-      "深層筋膜舒緩",
-      "身體全效油推"
-    ],
-    "rating": 9.9,
-    "review_count": 34,
-    "id": 33
-  },
-  {
-    "name": "Terry",
-    "region": "雙北",
-    "regions": [
-      "雙北"
-    ],
-    "is_date_boyfriend": false,
-    "height": 183,
-    "weight": 77,
-    "age": 30,
-    "title": "雙北特約 · 專業芳療師",
-    "tags": [
-      "紳士體貼",
-      "手法細膩",
-      "力道可調",
-      "雙北推薦"
-    ],
-    "bio": "身形挺拔 (183cm/77kg)，性格溫和紳士。專精女性芳療舒壓與深層筋膜放鬆，手法沉穩細膩，提供頂級西門工作室與外出到府舒壓體驗。",
-    "avatar": "/static/masters/taipei/Terry.webp",
-    "images": [
-      "/static/masters/taipei/Terry.webp"
-    ],
-    "specialties": [
-      "高級指油壓芳療",
-      "深層筋膜舒緩",
-      "身體全效油推"
-    ],
-    "rating": 10.0,
-    "review_count": 35,
-    "id": 46
-  },
-  {
-    "name": "Tree",
-    "region": "雙北",
-    "regions": [
-      "雙北"
-    ],
-    "is_date_boyfriend": false,
-    "height": 175,
-    "weight": 70,
-    "age": 30,
-    "title": "雙北特約 · 專業芳療師",
-    "tags": [
-      "紳士體貼",
-      "手法細膩",
-      "力道可調",
-      "雙北推薦"
-    ],
-    "bio": "身形挺拔 (175cm/70kg)，性格溫和紳士。專精女性芳療舒壓與深層筋膜放鬆，手法沉穩細膩，提供頂級西門工作室與外出到府舒壓體驗。",
-    "avatar": "/static/masters/taipei/Tree.webp",
-    "images": [
-      "/static/masters/taipei/Tree.webp"
-    ],
-    "specialties": [
-      "高級指油壓芳療",
-      "深層筋膜舒緩",
-      "身體全效油推"
-    ],
-    "rating": 10.0,
-    "review_count": 35,
-    "id": 47
+    "id": 27,
+    "popularity_score": 4.0
   },
   {
     "name": "Tyler",
@@ -1114,7 +416,766 @@ const EMBEDDED_MASTERS = [
     ],
     "rating": 10.0,
     "review_count": 49,
-    "id": 4
+    "id": 4,
+    "popularity_score": 3.5
+  },
+  {
+    "name": "J",
+    "region": "雙北",
+    "regions": [
+      "雙北"
+    ],
+    "is_date_boyfriend": false,
+    "height": 175,
+    "weight": 63,
+    "age": 33,
+    "title": "雙北首席 · 舒緩芳療男師",
+    "tags": [
+      "紳士體貼",
+      "手法細膩",
+      "力道可調",
+      "雙北推薦"
+    ],
+    "bio": "雙北地區資深男師 (175cm/63kg)。注重女性貴賓私密感受與力道偏好，手法純熟細膩，提供頂級西門工作室與外出到府舒壓體驗。",
+    "avatar": "/static/masters/taipei/J.webp",
+    "images": [
+      "/static/masters/taipei/J.webp"
+    ],
+    "specialties": [
+      "高級指油壓芳療",
+      "深層筋膜舒緩",
+      "身體全效油推"
+    ],
+    "rating": 9.9,
+    "review_count": 40,
+    "id": 21,
+    "popularity_score": 2.0
+  },
+  {
+    "name": "Ace",
+    "region": "雙北",
+    "regions": [
+      "雙北"
+    ],
+    "is_date_boyfriend": false,
+    "height": 175,
+    "weight": 65,
+    "age": 32,
+    "title": "雙北首席 · 舒緩芳療男師",
+    "tags": [
+      "紳士體貼",
+      "手法細膩",
+      "力道可調",
+      "雙北推薦"
+    ],
+    "bio": "雙北地區資深男師 (175cm/65kg)。注重女性貴賓私密感受與力道偏好，手法純熟細膩，提供頂級西門工作室與外出到府舒壓體驗。",
+    "avatar": "/static/masters/taipei/Ace.webp",
+    "images": [
+      "/static/masters/taipei/Ace.webp"
+    ],
+    "specialties": [
+      "高級指油壓芳療",
+      "深層筋膜舒緩",
+      "身體全效油推"
+    ],
+    "rating": 10.0,
+    "review_count": 39,
+    "id": 15,
+    "popularity_score": 0.0
+  },
+  {
+    "name": "Allen",
+    "region": "雙北",
+    "regions": [
+      "雙北"
+    ],
+    "is_date_boyfriend": false,
+    "height": 174,
+    "weight": 70,
+    "age": 30,
+    "title": "雙北特約 · 專業芳療師",
+    "tags": [
+      "陽光溫暖",
+      "手法細緻",
+      "親切健談",
+      "雙北特約"
+    ],
+    "bio": "身形標準 (174cm/70kg)，性格溫和親切。專精女性芳療舒壓與深層筋膜放鬆，手法沉穩細膩，備受女性貴賓喜愛。",
+    "avatar": "/static/masters/taipei/Allen.webp",
+    "images": [
+      "/static/masters/taipei/Allen.webp"
+    ],
+    "specialties": [
+      "深層精油SPA",
+      "全身筋膜放鬆",
+      "肩頸痠痛釋放"
+    ],
+    "rating": 9.9,
+    "review_count": 35,
+    "id": 44,
+    "popularity_score": 0.0
+  },
+  {
+    "name": "Bryant",
+    "region": "雙北",
+    "regions": [
+      "雙北"
+    ],
+    "is_date_boyfriend": false,
+    "height": 180,
+    "weight": 74,
+    "age": 26,
+    "title": "雙北首席 · 舒緩芳療男師",
+    "tags": [
+      "紳士體貼",
+      "手法細膩",
+      "力道可調",
+      "雙北推薦"
+    ],
+    "bio": "雙北地區資深男師 (180cm/74kg)。注重女性貴賓私密感受與力道偏好，手法純熟細膩，提供頂級西門工作室與外出到府舒壓體驗。",
+    "avatar": "/static/masters/taipei/Bryant.webp",
+    "images": [
+      "/static/masters/taipei/Bryant.webp"
+    ],
+    "specialties": [
+      "高級指油壓芳療",
+      "深層筋膜舒緩",
+      "身體全效油推"
+    ],
+    "rating": 10.0,
+    "review_count": 33,
+    "id": 16,
+    "popularity_score": 0.0
+  },
+  {
+    "name": "Charles",
+    "region": "雙北",
+    "regions": [
+      "雙北"
+    ],
+    "is_date_boyfriend": false,
+    "height": 179,
+    "weight": 77,
+    "age": 26,
+    "title": "雙北首席 · 舒緩芳療男師",
+    "tags": [
+      "紳士體貼",
+      "手法細膩",
+      "力道可調",
+      "雙北推薦"
+    ],
+    "bio": "雙北地區資深男師 (179cm/77kg)。注重女性貴賓私密感受與力道偏好，手法純熟細膩，提供頂級西門工作室與外出到府舒壓體驗。",
+    "avatar": "/static/masters/taipei/Charles.webp",
+    "images": [
+      "/static/masters/taipei/Charles.webp"
+    ],
+    "specialties": [
+      "高級指油壓芳療",
+      "深層筋膜舒緩",
+      "身體全效油推"
+    ],
+    "rating": 10.0,
+    "review_count": 33,
+    "id": 17,
+    "popularity_score": 0.0
+  },
+  {
+    "name": "Chou",
+    "region": "雙北",
+    "regions": [
+      "雙北"
+    ],
+    "is_date_boyfriend": false,
+    "height": 183,
+    "weight": 70,
+    "age": 21,
+    "title": "雙北特約 · 專業芳療師",
+    "tags": [
+      "紳士體貼",
+      "手法細膩",
+      "力道可調",
+      "雙北推薦"
+    ],
+    "bio": "身形挺拔 (183cm/70kg)，性格溫和紳士。專精女性芳療舒壓與深層筋膜放鬆，手法沉穩細膩，提供頂級西門工作室與外出到府舒壓體驗。",
+    "avatar": "/static/masters/taipei/Chou.webp",
+    "images": [
+      "/static/masters/taipei/Chou.webp"
+    ],
+    "specialties": [
+      "高級指油壓芳療",
+      "深層筋膜舒緩",
+      "身體全效油推"
+    ],
+    "rating": 10.0,
+    "review_count": 35,
+    "id": 45,
+    "popularity_score": 0.0
+  },
+  {
+    "name": "Circle",
+    "region": "雙北 / 一日男友",
+    "regions": [
+      "雙北",
+      "一日男友"
+    ],
+    "is_date_boyfriend": true,
+    "height": 177,
+    "weight": 75,
+    "age": 24,
+    "title": "人氣男師 · 一日男友",
+    "tags": [
+      "一日男友首選",
+      "熱心助人",
+      "耐心傾聽",
+      "活潑開朗"
+    ],
+    "bio": "身形標準 (177cm/75kg)，性格細膩紳士。擅長傾聽陪伴、約會伴遊與溫柔舒壓，深受女性貴賓高度好評與指名。",
+    "avatar": "/static/masters/date_club/Circle.webp",
+    "images": [
+      "/static/masters/date_club/Circle.webp",
+      "/static/masters/taipei/Circle.webp"
+    ],
+    "specialties": [
+      "一日男友約會陪伴",
+      "指壓油壓深度放鬆",
+      "深層筋膜釋壓"
+    ],
+    "rating": 10.0,
+    "review_count": 45,
+    "id": 2,
+    "popularity_score": 0.0
+  },
+  {
+    "name": "Eric",
+    "region": "雙北",
+    "regions": [
+      "雙北"
+    ],
+    "is_date_boyfriend": false,
+    "height": 175,
+    "weight": 75,
+    "age": 35,
+    "title": "雙北首席 · 舒緩芳療男師",
+    "tags": [
+      "紳士體貼",
+      "手法細膩",
+      "力道可調",
+      "雙北推薦"
+    ],
+    "bio": "雙北地區資深男師 (175cm/75kg)。注重女性貴賓私密感受與力道偏好，手法純熟細膩，提供頂級西門工作室與外出到府舒壓體驗。",
+    "avatar": "/static/masters/taipei/Eric.webp",
+    "images": [
+      "/static/masters/taipei/Eric.webp"
+    ],
+    "specialties": [
+      "高級指油壓芳療",
+      "深層筋膜舒緩",
+      "身體全效油推"
+    ],
+    "rating": 9.9,
+    "review_count": 42,
+    "id": 18,
+    "popularity_score": 0.0
+  },
+  {
+    "name": "Ethan",
+    "region": "雙北",
+    "regions": [
+      "雙北"
+    ],
+    "is_date_boyfriend": false,
+    "height": 175,
+    "weight": 66,
+    "age": 26,
+    "title": "雙北首席 · 舒緩芳療男師",
+    "tags": [
+      "紳士體貼",
+      "手法細膩",
+      "力道可調",
+      "雙北推薦"
+    ],
+    "bio": "雙北地區資深男師 (175cm/66kg)。注重女性貴賓私密感受與力道偏好，手法純熟細膩，提供頂級西門工作室與外出到府舒壓體驗。",
+    "avatar": "/static/masters/taipei/Ethan.webp",
+    "images": [
+      "/static/masters/taipei/Ethan.webp"
+    ],
+    "specialties": [
+      "高級指油壓芳療",
+      "深層筋膜舒緩",
+      "身體全效油推"
+    ],
+    "rating": 10.0,
+    "review_count": 33,
+    "id": 19,
+    "popularity_score": 0.0
+  },
+  {
+    "name": "Jax",
+    "region": "雙北",
+    "regions": [
+      "雙北"
+    ],
+    "is_date_boyfriend": false,
+    "height": 172,
+    "weight": 56,
+    "age": 26,
+    "title": "雙北首席 · 舒緩芳療男師",
+    "tags": [
+      "紳士體貼",
+      "手法細膩",
+      "力道可調",
+      "雙北推薦"
+    ],
+    "bio": "雙北地區資深男師 (172cm/56kg)。注重女性貴賓私密感受與力道偏好，手法純熟細膩，提供頂級西門工作室與外出到府舒壓體驗。",
+    "avatar": "/static/masters/taipei/Jax.webp",
+    "images": [
+      "/static/masters/taipei/Jax.webp"
+    ],
+    "specialties": [
+      "高級指油壓芳療",
+      "深層筋膜舒緩",
+      "身體全效油推"
+    ],
+    "rating": 10.0,
+    "review_count": 33,
+    "id": 22,
+    "popularity_score": 0.0
+  },
+  {
+    "name": "Jay",
+    "region": "雙北",
+    "regions": [
+      "雙北"
+    ],
+    "is_date_boyfriend": false,
+    "height": 175,
+    "weight": 73,
+    "age": 29,
+    "title": "雙北首席 · 舒緩芳療男師",
+    "tags": [
+      "紳士體貼",
+      "手法細膩",
+      "力道可調",
+      "雙北推薦"
+    ],
+    "bio": "雙北地區資深男師 (177cm/73kg)。注重女性貴賓私密感受與力道偏好，手法純熟細膩，提供頂級西門工作室與外出到府舒壓體驗。",
+    "avatar": "/static/masters/taipei/Jay.webp",
+    "images": [
+      "/static/masters/taipei/Jay.webp"
+    ],
+    "specialties": [
+      "高級指油壓芳療",
+      "深層筋膜舒緩",
+      "身體全效油推"
+    ],
+    "rating": 9.9,
+    "review_count": 36,
+    "id": 23,
+    "popularity_score": 0.0
+  },
+  {
+    "id": 40,
+    "name": "Justin",
+    "region": "雙北",
+    "regions": [
+      "雙北"
+    ],
+    "is_date_boyfriend": false,
+    "height": 172,
+    "weight": 63,
+    "age": 28,
+    "title": "專屬芳療師",
+    "tags": [
+      "陽光健美",
+      "深層放鬆"
+    ],
+    "bio": "",
+    "avatar": "/static/masters/taipei/Justin.webp",
+    "images": [
+      "/static/masters/taipei/Justin.webp"
+    ],
+    "specialties": [
+      "油壓舒壓",
+      "指壓放鬆"
+    ],
+    "rating": 10.0,
+    "review_count": 35,
+    "popularity_score": 0.0
+  },
+  {
+    "name": "Kenneth",
+    "region": "雙北",
+    "regions": [
+      "雙北"
+    ],
+    "is_date_boyfriend": false,
+    "height": 173,
+    "weight": 60,
+    "age": 24,
+    "title": "雙北特約 · 專業芳療師",
+    "tags": [
+      "紳士體貼",
+      "手法細膩",
+      "力道可調",
+      "雙北推薦"
+    ],
+    "bio": "身形勻稱修長 (173cm/60kg)，性格溫和紳士。專精女性芳療舒壓與深層筋膜放鬆，手法沉穩細膩，提供頂級西門工作室與外出到府舒壓體驗。",
+    "avatar": "/static/masters/taipei/Kenneth.webp",
+    "images": [
+      "/static/masters/taipei/Kenneth.webp"
+    ],
+    "specialties": [
+      "高級指油壓芳療",
+      "深層筋膜舒緩",
+      "身體全效油推"
+    ],
+    "rating": 10.0,
+    "review_count": 35,
+    "id": 48,
+    "popularity_score": 0.0
+  },
+  {
+    "name": "Kevin",
+    "region": "雙北",
+    "regions": [
+      "雙北"
+    ],
+    "is_date_boyfriend": false,
+    "height": 175,
+    "weight": 66,
+    "age": 23,
+    "title": "雙北首席 · 舒緩芳療男師",
+    "tags": [
+      "紳士體貼",
+      "手法細膩",
+      "力道可調",
+      "雙北推薦"
+    ],
+    "bio": "雙北地區資深男師 (175cm/66kg)。注重女性貴賓私密感受與力道偏好，手法純熟細膩，提供頂級西門工作室與外出到府舒壓體驗。",
+    "avatar": "/static/masters/taipei/Kevin.webp?v=2",
+    "images": [
+      "/static/masters/taipei/Kevin.webp?v=2"
+    ],
+    "specialties": [
+      "高級指油壓芳療",
+      "深層筋膜舒緩",
+      "身體全效油推"
+    ],
+    "rating": 9.9,
+    "review_count": 55,
+    "id": 24,
+    "popularity_score": 0.0
+  },
+  {
+    "id": 41,
+    "name": "Lin",
+    "region": "雙北",
+    "regions": [
+      "雙北"
+    ],
+    "is_date_boyfriend": false,
+    "height": 175,
+    "weight": 63,
+    "age": 27,
+    "title": "專屬芳療師",
+    "tags": [
+      "溫柔細膩",
+      "親切體貼"
+    ],
+    "bio": "",
+    "avatar": "/static/masters/taipei/Lin.webp",
+    "images": [
+      "/static/masters/taipei/Lin.webp"
+    ],
+    "specialties": [
+      "油壓舒壓",
+      "指壓放鬆"
+    ],
+    "rating": 10.0,
+    "review_count": 32,
+    "popularity_score": 0.0
+  },
+  {
+    "id": 42,
+    "name": "Luc",
+    "region": "雙北",
+    "regions": [
+      "雙北"
+    ],
+    "is_date_boyfriend": false,
+    "height": 185,
+    "weight": 75,
+    "age": 35,
+    "title": "專屬芳療師",
+    "tags": [
+      "肌肉健美",
+      "深層指壓"
+    ],
+    "bio": "",
+    "avatar": "/static/masters/taipei/Luc.webp",
+    "images": [
+      "/static/masters/taipei/Luc.webp"
+    ],
+    "specialties": [
+      "油壓舒壓",
+      "指壓放鬆"
+    ],
+    "rating": 10.0,
+    "review_count": 38,
+    "popularity_score": 0.0
+  },
+  {
+    "name": "R",
+    "region": "雙北",
+    "regions": [
+      "雙北"
+    ],
+    "is_date_boyfriend": false,
+    "height": 188,
+    "weight": 86,
+    "age": 30,
+    "title": "雙北首席 · 舒緩芳療男師",
+    "tags": [
+      "紳士體貼",
+      "手法細膩",
+      "力道可調",
+      "雙北推薦"
+    ],
+    "bio": "雙北地區資深男師 (188cm/86kg)。注重女性貴賓私密感受與力道偏好，手法純熟細膩，提供頂級西門工作室與外出到府舒壓體驗。",
+    "avatar": "/static/masters/taipei/R.webp",
+    "images": [
+      "/static/masters/taipei/R.webp"
+    ],
+    "specialties": [
+      "高級指油壓芳療",
+      "深層筋膜舒緩",
+      "身體全效油推"
+    ],
+    "rating": 10.0,
+    "review_count": 37,
+    "id": 26,
+    "popularity_score": 0.0
+  },
+  {
+    "name": "Rex",
+    "region": "雙北",
+    "regions": [
+      "雙北"
+    ],
+    "is_date_boyfriend": false,
+    "height": 180,
+    "weight": 75,
+    "age": 28,
+    "title": "雙北首席 · 舒緩芳療男師",
+    "tags": [
+      "紳士體貼",
+      "手法細膩",
+      "力道可調",
+      "雙北推薦"
+    ],
+    "bio": "雙北地區資深男師 (180cm/75kg)。注重女性貴賓私密感受與力道偏好，手法純熟細膩，提供頂級西門工作室與外出到府舒壓體驗。",
+    "avatar": "/static/masters/taipei/Rex.webp",
+    "images": [
+      "/static/masters/taipei/Rex.webp"
+    ],
+    "specialties": [
+      "高級指油壓芳療",
+      "深層筋膜舒緩",
+      "身體全效油推"
+    ],
+    "rating": 10.0,
+    "review_count": 35,
+    "id": 29,
+    "popularity_score": 0.0
+  },
+  {
+    "name": "Ryan",
+    "region": "雙北",
+    "regions": [
+      "雙北"
+    ],
+    "is_date_boyfriend": false,
+    "height": 182,
+    "weight": 80,
+    "age": 34,
+    "title": "雙北首席 · 舒緩芳療男師",
+    "tags": [
+      "紳士體貼",
+      "手法細膩",
+      "力道可調",
+      "雙北推薦"
+    ],
+    "bio": "雙北地區資深男師 (182cm/80kg)。注重女性貴賓私密感受與力道偏好，手法純熟細膩，提供頂級西門工作室與外出到府舒壓體驗。",
+    "avatar": "/static/masters/taipei/Ryan.webp",
+    "images": [
+      "/static/masters/taipei/Ryan.webp"
+    ],
+    "specialties": [
+      "高級指油壓芳療",
+      "深層筋膜舒緩",
+      "身體全效油推"
+    ],
+    "rating": 10.0,
+    "review_count": 41,
+    "id": 30,
+    "popularity_score": 0.0
+  },
+  {
+    "name": "S",
+    "region": "雙北",
+    "regions": [
+      "雙北"
+    ],
+    "is_date_boyfriend": false,
+    "height": 180,
+    "weight": 86,
+    "age": 27,
+    "title": "雙北首席 · 舒緩芳療男師",
+    "tags": [
+      "紳士體貼",
+      "手法細膩",
+      "力道可調",
+      "雙北推薦"
+    ],
+    "bio": "雙北地區資深男師 (180cm/86kg)。注重女性貴賓私密感受與力道偏好，手法純熟細膩，提供頂級西門工作室與外出到府舒壓體驗。",
+    "avatar": "/static/masters/taipei/S_1.webp",
+    "images": [
+      "/static/masters/taipei/S_1.webp"
+    ],
+    "specialties": [
+      "高級指油壓芳療",
+      "深層筋膜舒緩",
+      "身體全效油推"
+    ],
+    "rating": 9.9,
+    "review_count": 34,
+    "id": 31,
+    "popularity_score": 0.0
+  },
+  {
+    "id": 43,
+    "name": "Scott",
+    "region": "雙北",
+    "regions": [
+      "雙北"
+    ],
+    "is_date_boyfriend": false,
+    "height": 179,
+    "weight": 76,
+    "age": 27,
+    "title": "專屬芳療師",
+    "tags": [
+      "陽光帥氣",
+      "手法細緻"
+    ],
+    "bio": "",
+    "avatar": "/static/masters/taipei/Scott.webp",
+    "images": [
+      "/static/masters/taipei/Scott.webp"
+    ],
+    "specialties": [
+      "油壓舒壓",
+      "指壓放鬆"
+    ],
+    "rating": 10.0,
+    "review_count": 30,
+    "popularity_score": 0.0
+  },
+  {
+    "name": "Taeyang",
+    "region": "雙北",
+    "regions": [
+      "雙北"
+    ],
+    "is_date_boyfriend": false,
+    "height": 175,
+    "weight": 73,
+    "age": 27,
+    "title": "雙北首席 · 舒緩芳療男師",
+    "tags": [
+      "紳士體貼",
+      "手法細膩",
+      "力道可調",
+      "雙北推薦"
+    ],
+    "bio": "雙北地區資深男師 (175cm/73kg)。注重女性貴賓私密感受與力道偏好，手法純熟細膩，提供頂級西門工作室與外出到府舒壓體驗。",
+    "avatar": "/static/masters/taipei/Taeyang.webp",
+    "images": [
+      "/static/masters/taipei/Taeyang.webp"
+    ],
+    "specialties": [
+      "高級指油壓芳療",
+      "深層筋膜舒緩",
+      "身體全效油推"
+    ],
+    "rating": 9.9,
+    "review_count": 34,
+    "id": 33,
+    "popularity_score": 0.0
+  },
+  {
+    "name": "Terry",
+    "region": "雙北",
+    "regions": [
+      "雙北"
+    ],
+    "is_date_boyfriend": false,
+    "height": 183,
+    "weight": 77,
+    "age": 30,
+    "title": "雙北特約 · 專業芳療師",
+    "tags": [
+      "紳士體貼",
+      "手法細膩",
+      "力道可調",
+      "雙北推薦"
+    ],
+    "bio": "身形挺拔 (183cm/77kg)，性格溫和紳士。專精女性芳療舒壓與深層筋膜放鬆，手法沉穩細膩，提供頂級西門工作室與外出到府舒壓體驗。",
+    "avatar": "/static/masters/taipei/Terry.webp",
+    "images": [
+      "/static/masters/taipei/Terry.webp"
+    ],
+    "specialties": [
+      "高級指油壓芳療",
+      "深層筋膜舒緩",
+      "身體全效油推"
+    ],
+    "rating": 10.0,
+    "review_count": 35,
+    "id": 46,
+    "popularity_score": 0.0
+  },
+  {
+    "name": "Tree",
+    "region": "雙北",
+    "regions": [
+      "雙北"
+    ],
+    "is_date_boyfriend": false,
+    "height": 175,
+    "weight": 70,
+    "age": 30,
+    "title": "雙北特約 · 專業芳療師",
+    "tags": [
+      "紳士體貼",
+      "手法細膩",
+      "力道可調",
+      "雙北推薦"
+    ],
+    "bio": "身形挺拔 (175cm/70kg)，性格溫和紳士。專精女性芳療舒壓與深層筋膜放鬆，手法沉穩細膩，提供頂級西門工作室與外出到府舒壓體驗。",
+    "avatar": "/static/masters/taipei/Tree.webp",
+    "images": [
+      "/static/masters/taipei/Tree.webp"
+    ],
+    "specialties": [
+      "高級指油壓芳療",
+      "深層筋膜舒緩",
+      "身體全效油推"
+    ],
+    "rating": 10.0,
+    "review_count": 35,
+    "id": 47,
+    "popularity_score": 0.0
   },
   {
     "name": "Venson",
@@ -1145,38 +1206,8 @@ const EMBEDDED_MASTERS = [
     ],
     "rating": 10.0,
     "review_count": 52,
-    "id": 34
-  },
-  {
-    "name": "Wayne",
-    "region": "雙北",
-    "regions": [
-      "雙北"
-    ],
-    "is_date_boyfriend": false,
-    "height": 177,
-    "weight": 68,
-    "age": 21,
-    "title": "雙北首席 · 舒緩芳療男師",
-    "tags": [
-      "紳士體貼",
-      "手法細膩",
-      "力道可調",
-      "雙北推薦"
-    ],
-    "bio": "雙北地區資深男師 (177cm/68kg)。注重女性貴賓私密感受與力道偏好，手法純熟細膩，提供頂級西門工作室與外出到府舒壓體驗。",
-    "avatar": "/static/masters/taipei/Wayne.webp",
-    "images": [
-      "/static/masters/taipei/Wayne.webp"
-    ],
-    "specialties": [
-      "高級指油壓芳療",
-      "深層筋膜舒緩",
-      "身體全效油推"
-    ],
-    "rating": 10.0,
-    "review_count": 42,
-    "id": 6
+    "id": 34,
+    "popularity_score": 0.0
   },
   {
     "name": "Wei",
@@ -1207,7 +1238,40 @@ const EMBEDDED_MASTERS = [
     ],
     "rating": 9.9,
     "review_count": 36,
-    "id": 35
+    "id": 35,
+    "popularity_score": 0.0
+  },
+  {
+    "name": "RJ",
+    "region": "台中",
+    "regions": [
+      "台中"
+    ],
+    "is_date_boyfriend": false,
+    "height": 176,
+    "weight": 60,
+    "age": 31,
+    "title": "台中駐點 · 舒緩芳療男師",
+    "tags": [
+      "陽光親切",
+      "手法純熟",
+      "溫和健談",
+      "台中人氣"
+    ],
+    "bio": "台中地區專屬服務芳療男師 (176cm/60kg)。以溫潤流暢手法搭配特選精油，專業到府與旅館服務，為您舒解整日疲憊。",
+    "avatar": "/static/masters/taichung/RJ.webp",
+    "images": [
+      "/static/masters/taichung/RJ.webp"
+    ],
+    "specialties": [
+      "指壓油壓雙重手法",
+      "全身深層油推",
+      "肩頸痠痛釋放"
+    ],
+    "rating": 9.9,
+    "review_count": 39,
+    "id": 12,
+    "popularity_score": 4.0
   },
   {
     "name": "Alan",
@@ -1238,7 +1302,8 @@ const EMBEDDED_MASTERS = [
     ],
     "rating": 9.9,
     "review_count": 36,
-    "id": 7
+    "id": 7,
+    "popularity_score": 2.0
   },
   {
     "name": "Frank",
@@ -1271,7 +1336,8 @@ const EMBEDDED_MASTERS = [
     ],
     "rating": 9.9,
     "review_count": 33,
-    "id": 8
+    "id": 8,
+    "popularity_score": 0.0
   },
   {
     "name": "HANK",
@@ -1302,7 +1368,8 @@ const EMBEDDED_MASTERS = [
     ],
     "rating": 9.9,
     "review_count": 35,
-    "id": 9
+    "id": 9,
+    "popularity_score": 0.0
   },
   {
     "name": "Nat",
@@ -1333,38 +1400,8 @@ const EMBEDDED_MASTERS = [
     ],
     "rating": 9.9,
     "review_count": 38,
-    "id": 11
-  },
-  {
-    "name": "RJ",
-    "region": "台中",
-    "regions": [
-      "台中"
-    ],
-    "is_date_boyfriend": false,
-    "height": 176,
-    "weight": 60,
-    "age": 31,
-    "title": "台中駐點 · 舒緩芳療男師",
-    "tags": [
-      "陽光親切",
-      "手法純熟",
-      "溫和健談",
-      "台中人氣"
-    ],
-    "bio": "台中地區專屬服務芳療男師 (176cm/60kg)。以溫潤流暢手法搭配特選精油，專業到府與旅館服務，為您舒解整日疲憊。",
-    "avatar": "/static/masters/taichung/RJ.webp",
-    "images": [
-      "/static/masters/taichung/RJ.webp"
-    ],
-    "specialties": [
-      "指壓油壓雙重手法",
-      "全身深層油推",
-      "肩頸痠痛釋放"
-    ],
-    "rating": 9.9,
-    "review_count": 39,
-    "id": 12
+    "id": 11,
+    "popularity_score": 0.0
   },
   {
     "name": "SS",
@@ -1395,7 +1432,8 @@ const EMBEDDED_MASTERS = [
     ],
     "rating": 9.9,
     "review_count": 37,
-    "id": 13
+    "id": 13,
+    "popularity_score": 0.0
   },
   {
     "name": "SUN",
@@ -1426,38 +1464,8 @@ const EMBEDDED_MASTERS = [
     ],
     "rating": 9.9,
     "review_count": 36,
-    "id": 14
-  },
-  {
-    "name": "MAX",
-    "region": "高雄",
-    "regions": [
-      "高雄"
-    ],
-    "is_date_boyfriend": false,
-    "height": 178,
-    "weight": 75,
-    "age": 30,
-    "title": "人氣男師 · 高雄駐點",
-    "tags": [
-      "溫柔細膩",
-      "帥氣型男",
-      "深層釋壓",
-      "高雄人氣"
-    ],
-    "bio": "標準修長身形 (178cm/75kg)，性格細膩溫柔。擅長全身經絡與深層放鬆，營造專屬浪漫舒適時光。",
-    "avatar": "/static/masters/kaohsiung/MAX.webp",
-    "images": [
-      "/static/masters/kaohsiung/MAX.webp"
-    ],
-    "specialties": [
-      "全身經絡油壓芳療",
-      "深層筋膜釋壓",
-      "精油舒壓"
-    ],
-    "rating": 10.0,
-    "review_count": 28,
-    "id": 37
+    "id": 14,
+    "popularity_score": 0.0
   },
   {
     "name": "QQ",
@@ -1488,7 +1496,8 @@ const EMBEDDED_MASTERS = [
     ],
     "rating": 9.9,
     "review_count": 30,
-    "id": 39
+    "id": 39,
+    "popularity_score": 2.0
   },
   {
     "name": "TP",
@@ -1519,7 +1528,40 @@ const EMBEDDED_MASTERS = [
     ],
     "rating": 9.9,
     "review_count": 32,
-    "id": 36
+    "id": 36,
+    "popularity_score": 2.0
+  },
+  {
+    "name": "MAX",
+    "region": "高雄",
+    "regions": [
+      "高雄"
+    ],
+    "is_date_boyfriend": false,
+    "height": 178,
+    "weight": 75,
+    "age": 30,
+    "title": "人氣男師 · 高雄駐點",
+    "tags": [
+      "溫柔細膩",
+      "帥氣型男",
+      "深層釋壓",
+      "高雄人氣"
+    ],
+    "bio": "標準修長身形 (178cm/75kg)，性格細膩溫柔。擅長全身經絡與深層放鬆，營造專屬浪漫舒適時光。",
+    "avatar": "/static/masters/kaohsiung/MAX.webp",
+    "images": [
+      "/static/masters/kaohsiung/MAX.webp"
+    ],
+    "specialties": [
+      "全身經絡油壓芳療",
+      "深層筋膜釋壓",
+      "精油舒壓"
+    ],
+    "rating": 10.0,
+    "review_count": 28,
+    "id": 37,
+    "popularity_score": 0.0
   },
   {
     "name": "Vito",
@@ -1547,11 +1589,32 @@ const EMBEDDED_MASTERS = [
     ],
     "rating": 10.0,
     "review_count": 42,
-    "id": 5
+    "id": 5,
+    "popularity_score": 3.0
   }
 ];
 
-// 依地區優先 (雙北 → 台中 → 高雄 → 一日男友)，同地區內再按英文字母 A-Z 排序
+// 依地區優先 (雙北 → 台中 → 高雄 → 一日男友)，同地區內先按受歡迎程度 (popularity_score 高→低) 再按英文字母 A-Z 排序
+const FEMALE_POPULARITY_MAP = {
+  ice: 12,
+  sunny: 10,
+  calvin: 8,
+  wayne: 6,
+  rj: 4,
+  tyler: 3.5,
+  vito: 3,
+  alan: 2,
+  j: 2,
+  qq: 2,
+  tp: 2
+};
+
+function getMasterPopularity(m) {
+  if (typeof m.popularity_score === 'number') return m.popularity_score;
+  const key = (m.name || '').trim().toLowerCase();
+  return FEMALE_POPULARITY_MAP[key] || 0;
+}
+
 function getPrimaryRegionRank(m) {
   const regs = m.regions || [m.region || ''];
   if (regs.some(r => r && (r.includes('雙北') || r.includes('台北')))) return 1;
@@ -1567,6 +1630,8 @@ function sortMastersByRegionAndName(list, regionFilter = '全部') {
       const rDiff = getPrimaryRegionRank(a) - getPrimaryRegionRank(b);
       if (rDiff !== 0) return rDiff;
     }
+    const pDiff = getMasterPopularity(b) - getMasterPopularity(a);
+    if (pDiff !== 0) return pDiff;
     return (a.name || '').localeCompare(b.name || '', 'en', { sensitivity: 'base' });
   });
 }
@@ -1642,6 +1707,7 @@ function renderMasters() {
     const card = document.createElement('div');
     card.className = 'master-card glass-card glass-card-interactive flex flex-col overflow-hidden bg-white border border-stone-200 rounded-2xl shadow-xs';
     card.dataset.name = m.name || '';
+    card.dataset.popularity = String(getMasterPopularity(m));
     card.dataset.allOrder = String(idx);
     card.dataset.region = m.region || '';
     card.dataset.isBf = (m.is_date_boyfriend || (m.regions && m.regions.includes('一日男友')) || (m.region && m.region.includes('一日男友'))) ? 'true' : 'false';
@@ -1720,6 +1786,8 @@ window.filterRegion = function(reg) {
       if (reg === '全部') {
         return Number(a.dataset.allOrder || 0) - Number(b.dataset.allOrder || 0);
       }
+      const pDiff = Number(b.dataset.popularity || 0) - Number(a.dataset.popularity || 0);
+      if (pDiff !== 0) return pDiff;
       return (a.dataset.name || '').localeCompare(b.dataset.name || '', 'en', { sensitivity: 'base' });
     });
     orderedCards.forEach(card => {
