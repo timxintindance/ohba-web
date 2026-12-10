@@ -2502,7 +2502,6 @@ window.openLightbox = function(picsJson, startIndex, altText) {
   const track = document.getElementById('lightbox-track');
   const prevBtn = document.getElementById('lightbox-prev');
   const nextBtn = document.getElementById('lightbox-next');
-  const hint = document.getElementById('lightbox-hint');
   const counter = document.getElementById('lightbox-counter');
   const dots = document.getElementById('lightbox-dots');
   const hasMultiple = currentLightboxImages.length > 1;
@@ -2541,7 +2540,6 @@ window.openLightbox = function(picsJson, startIndex, altText) {
 
   if (prevBtn) prevBtn.classList.toggle('hidden', !hasMultiple);
   if (nextBtn) nextBtn.classList.toggle('hidden', !hasMultiple);
-  if (hint) hint.classList.toggle('hidden', !hasMultiple);
   if (counter) counter.classList.toggle('hidden', !hasMultiple);
 
   modal.classList.remove('hidden');
