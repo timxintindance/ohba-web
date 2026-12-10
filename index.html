@@ -66,7 +66,7 @@
   <!-- FontAwesome Icons -->
   <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
   <!-- Custom Light Luxury Salon CSS -->
-  <link rel="stylesheet" href="static/css/style.css?v=5.0">
+  <link rel="stylesheet" href="static/css/style.css?v=5.1">
 </head>
 <body class="bg-[#FAF8F5] text-[#2B2320] antialiased min-h-screen pb-24">
 
@@ -146,7 +146,7 @@
             <span class="w-2 h-5 rounded-full bg-gradient-to-b from-amber-600 to-rose-500 inline-block"></span>
             師傅形象牆 MASTER GALLERY
           </h3>
-          <p class="text-xs text-stone-500 mt-0.5">滑動照片瀏覽多圖 · 點「指定預約」直接帶入表單</p>
+          <p class="text-xs text-stone-500 mt-0.5">點擊首圖放大 · 左右滑動瀏覽更多照片 · 點「指定預約」直接帶入表單</p>
         </div>
       </div>
 
@@ -876,17 +876,27 @@
        MODALS：大圖燈箱 (Lightbox)、評價 (Review)、LINE 跳轉彈窗
        ════════════════════════════════════════════════════════════ -->
 
-  <!-- 1. Lightbox 燈箱 Modal (全螢幕瀏覽高清師傅相簿) -->
-  <div id="lightbox-modal" class="hidden fixed inset-0 z-50 bg-black/90 backdrop-blur-md flex flex-col justify-between p-4">
-    <div class="flex justify-end pt-2 pr-2">
-      <button onclick="closeLightbox()" class="w-10 h-10 rounded-full bg-white/20 text-white flex items-center justify-center text-lg hover:bg-white/30">
+  <!-- 1. Lightbox 燈箱 Modal (全螢幕瀏覽高清師傅相簿 · 支援左右滑動切換) -->
+  <div id="lightbox-modal" class="hidden fixed inset-0 z-50 bg-black/95 backdrop-blur-md flex flex-col justify-between p-3 sm:p-4 select-none" onclick="handleLightboxBackdropClick(event)">
+    <div class="flex items-center justify-between pt-1 px-2">
+      <div id="lightbox-counter" class="hidden px-3 py-1 rounded-full bg-white/10 text-white text-xs font-bold tracking-wider">1 / 1</div>
+      <button type="button" onclick="closeLightbox()" aria-label="關閉預覽" class="ml-auto w-10 h-10 rounded-full bg-white/15 text-white flex items-center justify-center text-lg hover:bg-white/25 transition-colors cursor-pointer">
         <i class="fas fa-times"></i>
       </button>
     </div>
-    <div id="lightbox-img-container" class="flex-1 flex items-center justify-center overflow-hidden">
-      <img id="lightbox-img" src="" class="max-h-[80vh] max-w-full object-contain rounded-xl shadow-2xl">
+    <div class="relative flex-1 min-h-0 flex items-center justify-center overflow-hidden my-2">
+      <button type="button" id="lightbox-prev" onclick="navigateLightbox(-1)" aria-label="上一張" class="hidden absolute left-1 sm:left-3 z-10 w-10 h-10 sm:w-11 sm:h-11 rounded-full bg-black/60 hover:bg-black/80 text-white border border-white/15 flex items-center justify-center text-base transition-all cursor-pointer">
+        <i class="fas fa-chevron-left"></i>
+      </button>
+      <div id="lightbox-track" class="snap-carousel w-full h-full items-center" onscroll="handleLightboxScroll()"></div>
+      <button type="button" id="lightbox-next" onclick="navigateLightbox(1)" aria-label="下一張" class="hidden absolute right-1 sm:right-3 z-10 w-10 h-10 sm:w-11 sm:h-11 rounded-full bg-black/60 hover:bg-black/80 text-white border border-white/15 flex items-center justify-center text-base transition-all cursor-pointer">
+        <i class="fas fa-chevron-right"></i>
+      </button>
     </div>
-    <div class="flex justify-center items-center gap-2 pb-6" id="lightbox-dots"></div>
+    <div class="flex flex-col items-center gap-2 pb-4 sm:pb-6">
+      <p id="lightbox-hint" class="hidden text-[11px] text-stone-300 tracking-wide">左右滑動切換其他照片</p>
+      <div class="flex justify-center items-center gap-2" id="lightbox-dots"></div>
+    </div>
   </div>
 
   <!-- 2. Review 顧客真實評價 Modal -->
@@ -937,6 +947,6 @@
   </footer>
 
   <!-- 前端 JavaScript 核心 (加上版本號確保手機與瀏覽器即時載入最新代碼) -->
-  <script src="static/js/customer.js?v=8.13"></script>
+  <script src="static/js/customer.js?v=8.14"></script>
 </body>
 </html>

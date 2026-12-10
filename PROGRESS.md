@@ -55,6 +55,14 @@ Opa-line-ai-bot-web/
 
 > **填寫規範**：請每次完成任務後，將最新的一筆日誌加在**本區塊的最上方**。
 
+### [2026-12-10 12:18] - 同步精選相簿多圖與「首圖形象照＋點擊燈箱左右滑動瀏覽」體驗升級 (v=8.14)
+- **操作者**：Antigravity (電腦端)
+- **圖片權威來源**：`I:\我的雲端硬碟\師傅圖片名單 網站用已挑選\女客`
+- **本次改動內容**：
+  1. 依精選女客資料夾完整同步 9 位多圖師傅相簿（`ICE` 2 張、`Sunny` 3 張、`Wayne` 3 張、`Tyler` 3 張、`J` 3 張、`Allen` 2 張、`Jay` 2 張、`S` 2 張、`Vito` 3 張），轉檔 `.jpg` / `.webp` 並更新 `data/masters_profile.json` 與 `static/js/customer.js` (`EMBEDDED_MASTERS`)；同時將跨區重複同張形象照的 `Calvin`、`Circle`、`Frank` 去重為單張。
+  2. 師傅形象牆卡片統一僅呈現首圖形象照（右上角顯示多圖張數徽章 `<i class="far fa-images"></i> N`），點擊首圖開啟全螢幕燈箱（`#lightbox-track`）即可透過手指左右滑動、滑鼠拖曳、左右箭頭按鈕或鍵盤方向鍵瀏覽其他照片。
+  3. 新增 `#lightbox-track img` `object-fit: contain` 樣式覆寫並更新快取版本至 `style.css?v=5.1`、`customer.js?v=8.14`。
+
 ### [2026-12-09 23:16] - 師傅列表改為「地區優先、同區依受歡迎程度排序」 (v=8.13)
 - **操作者**：Antigravity (電腦端)
 - **本次改動內容**：

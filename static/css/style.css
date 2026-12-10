@@ -214,6 +214,14 @@ h1, h2, h3, .brand-font {
   object-position: center top;
   display: block;
 }
+#lightbox-track img {
+  width: auto !important;
+  height: auto !important;
+  max-width: 100%;
+  max-height: 78vh;
+  object-fit: contain !important;
+  object-position: center !important;
+}
 
 /* 輪播圓點指示器 */
 .dot {

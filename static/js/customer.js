@@ -243,7 +243,8 @@ const EMBEDDED_MASTERS = [
     "bio": "雙北地區資深男師 (191cm/81kg)。注重女性貴賓私密感受與力道偏好，手法純熟細膩，提供頂級西門工作室與外出到府舒壓體驗。",
     "avatar": "/static/masters/taipei/ICE.webp",
     "images": [
-      "/static/masters/taipei/ICE.webp"
+      "/static/masters/taipei/ICE.webp",
+      "/static/masters/taipei/ICE_2.webp"
     ],
     "specialties": [
       "高級指油壓芳療",
@@ -275,7 +276,9 @@ const EMBEDDED_MASTERS = [
     "bio": "雙北地區資深男師 (182cm/87kg)。注重女性貴賓私密感受與力道偏好，手法純熟細膩，提供頂級西門工作室與外出到府舒壓體驗。",
     "avatar": "/static/masters/taipei/Sunny.webp",
     "images": [
-      "/static/masters/taipei/Sunny.webp"
+      "/static/masters/taipei/Sunny.webp",
+      "/static/masters/taipei/Sunny_2.webp",
+      "/static/masters/taipei/Sunny_3.webp"
     ],
     "specialties": [
       "高級指油壓芳療",
@@ -308,8 +311,7 @@ const EMBEDDED_MASTERS = [
     "bio": "身形標準 (184cm/82kg)，性格細膩紳士。擅長傾聽陪伴、約會伴遊與溫柔舒壓，深受女性貴賓高度好評與指名。",
     "avatar": "/static/masters/date_club/Calvin.webp",
     "images": [
-      "/static/masters/date_club/Calvin.webp",
-      "/static/masters/taipei/Calvin.webp"
+      "/static/masters/date_club/Calvin.webp"
     ],
     "specialties": [
       "一日男友約會陪伴",
@@ -341,7 +343,9 @@ const EMBEDDED_MASTERS = [
     "bio": "雙北地區資深男師 (177cm/68kg)。注重女性貴賓私密感受與力道偏好，手法純熟細膩，提供頂級西門工作室與外出到府舒壓體驗。",
     "avatar": "/static/masters/taipei/Wayne.webp",
     "images": [
-      "/static/masters/taipei/Wayne.webp"
+      "/static/masters/taipei/Wayne.webp",
+      "/static/masters/taipei/Wayne_2.webp",
+      "/static/masters/taipei/Wayne_3.webp"
     ],
     "specialties": [
       "高級指油壓芳療",
@@ -407,7 +411,8 @@ const EMBEDDED_MASTERS = [
     "avatar": "/static/masters/date_club/Tyler.webp",
     "images": [
       "/static/masters/date_club/Tyler.webp",
-      "/static/masters/taipei/Tyler.webp"
+      "/static/masters/taipei/Tyler.webp",
+      "/static/masters/taipei/Tyler_2.webp"
     ],
     "specialties": [
       "一日男友約會陪伴",
@@ -439,7 +444,9 @@ const EMBEDDED_MASTERS = [
     "bio": "雙北地區資深男師 (175cm/63kg)。注重女性貴賓私密感受與力道偏好，手法純熟細膩，提供頂級西門工作室與外出到府舒壓體驗。",
     "avatar": "/static/masters/taipei/J.webp",
     "images": [
-      "/static/masters/taipei/J.webp"
+      "/static/masters/taipei/J.webp",
+      "/static/masters/taipei/J_2.webp",
+      "/static/masters/taipei/J_3.webp"
     ],
     "specialties": [
       "高級指油壓芳療",
@@ -503,7 +510,8 @@ const EMBEDDED_MASTERS = [
     "bio": "身形標準 (174cm/70kg)，性格溫和親切。專精女性芳療舒壓與深層筋膜放鬆，手法沉穩細膩，備受女性貴賓喜愛。",
     "avatar": "/static/masters/taipei/Allen.webp",
     "images": [
-      "/static/masters/taipei/Allen.webp"
+      "/static/masters/taipei/Allen.webp",
+      "/static/masters/taipei/Allen_2.webp"
     ],
     "specialties": [
       "深層精油SPA",
@@ -632,8 +640,7 @@ const EMBEDDED_MASTERS = [
     "bio": "身形標準 (177cm/75kg)，性格細膩紳士。擅長傾聽陪伴、約會伴遊與溫柔舒壓，深受女性貴賓高度好評與指名。",
     "avatar": "/static/masters/date_club/Circle.webp",
     "images": [
-      "/static/masters/date_club/Circle.webp",
-      "/static/masters/taipei/Circle.webp"
+      "/static/masters/date_club/Circle.webp"
     ],
     "specialties": [
       "一日男友約會陪伴",
@@ -761,7 +768,8 @@ const EMBEDDED_MASTERS = [
     "bio": "雙北地區資深男師 (177cm/73kg)。注重女性貴賓私密感受與力道偏好，手法純熟細膩，提供頂級西門工作室與外出到府舒壓體驗。",
     "avatar": "/static/masters/taipei/Jay.webp",
     "images": [
-      "/static/masters/taipei/Jay.webp"
+      "/static/masters/taipei/Jay.webp",
+      "/static/masters/taipei/Jay_2.webp"
     ],
     "specialties": [
       "高級指油壓芳療",
@@ -1040,7 +1048,8 @@ const EMBEDDED_MASTERS = [
     "bio": "雙北地區資深男師 (180cm/86kg)。注重女性貴賓私密感受與力道偏好，手法純熟細膩，提供頂級西門工作室與外出到府舒壓體驗。",
     "avatar": "/static/masters/taipei/S_1.webp",
     "images": [
-      "/static/masters/taipei/S_1.webp"
+      "/static/masters/taipei/S_1.webp",
+      "/static/masters/taipei/S_2.webp"
     ],
     "specialties": [
       "高級指油壓芳療",
@@ -1326,8 +1335,7 @@ const EMBEDDED_MASTERS = [
     "bio": "台中地區專屬服務芳療男師 (177cm/70kg)。以溫潤流暢手法搭配特選精油，專業到府與旅館服務，為您舒解整日疲憊。",
     "avatar": "/static/masters/kaohsiung/Frank.webp",
     "images": [
-      "/static/masters/kaohsiung/Frank.webp",
-      "/static/masters/taichung/Frank.webp"
+      "/static/masters/kaohsiung/Frank.webp"
     ],
     "specialties": [
       "指壓油壓雙重手法",
@@ -1580,7 +1588,9 @@ const EMBEDDED_MASTERS = [
     "bio": "身形標準 (186cm/70kg)，性格細膩紳士。擅長傾聽陪伴、約會伴遊與溫柔舒壓，深受女性貴賓高度好評與指名。",
     "avatar": "/static/masters/date_club/Vito.webp",
     "images": [
-      "/static/masters/date_club/Vito.webp"
+      "/static/masters/date_club/Vito.webp",
+      "/static/masters/date_club/Vito_2.webp",
+      "/static/masters/date_club/Vito_3.webp"
     ],
     "specialties": [
       "一日男友約會陪伴",
@@ -1684,28 +1694,14 @@ function renderMasters() {
   list.forEach((m, idx) => {
     const rawPhotos = m.images && m.images.length > 0 ? m.images : [m.avatar];
     const photos = rawPhotos.map(p => (p && p.startsWith('/')) ? p.slice(1) : (p || 'static/masters/taipei/Ace.webp'));
+    const coverPhoto = photos[0] || 'static/masters/taipei/Ace.webp';
     const picsJson = encodeURIComponent(JSON.stringify(photos));
-
-    let imagesHtml = '';
-    photos.forEach((pic, pIdx) => {
-      imagesHtml += `
-        <div class="relative w-full h-full min-w-full flex-shrink-0 snap-center cursor-pointer overflow-hidden bg-stone-100" onclick="openLightbox('${picsJson}', ${pIdx})" style="width: 100%; height: 100%;">
-          <img src="${pic}" class="w-full h-full object-cover object-top transition-transform duration-500 hover:scale-105" alt="${m.name}" style="width: 100%; height: 100%; display: block;" loading="lazy" decoding="async" onerror="this.onerror=null; this.src='static/masters/taipei/Ace.webp';">
-        </div>
-      `;
-    });
-
-    let dotsHtml = '';
-    if (photos.length > 1) {
-      dotsHtml = `<div id="dots-${idx}" class="flex gap-1 justify-center absolute bottom-2 left-0 right-0 z-10 pointer-events-none">`;
-      photos.forEach((_, i) => {
-        dotsHtml += `<div class="dot ${i === 0 ? 'active' : ''}"></div>`;
-      });
-      dotsHtml += `</div>`;
-    }
+    const multiBadge = photos.length > 1
+      ? `<div class="absolute top-3 right-3 bg-black/60 backdrop-blur-md px-2 py-0.5 rounded-full text-[10px] font-bold text-white/95 border border-white/20 flex items-center gap-1 shadow-xs z-10 pointer-events-none"><i class="far fa-images text-amber-300"></i> ${photos.length}</div>`
+      : '';
 
     const card = document.createElement('div');
-    card.className = 'master-card glass-card glass-card-interactive flex flex-col overflow-hidden bg-white border border-stone-200 rounded-2xl shadow-xs';
+    card.className = 'master-card glass-card glass-card-interactive group flex flex-col overflow-hidden bg-white border border-stone-200 rounded-2xl shadow-xs';
     card.dataset.name = m.name || '';
     card.dataset.popularity = String(getMasterPopularity(m));
     card.dataset.allOrder = String(idx);
@@ -1713,16 +1709,14 @@ function renderMasters() {
     card.dataset.isBf = (m.is_date_boyfriend || (m.regions && m.regions.includes('一日男友')) || (m.region && m.region.includes('一日男友'))) ? 'true' : 'false';
 
     card.innerHTML = `
-      <!-- 輪播相簿容器 (4:5 滿版直式照片) -->
-      <div class="relative w-full aspect-[4/5] min-h-[300px] overflow-hidden bg-stone-100" style="aspect-ratio: 4/5; min-height: 300px;">
-        <div class="snap-carousel absolute inset-0 w-full h-full" onscroll="handleCardScroll(this, ${idx})" style="width: 100%; height: 100%; display: flex; overflow-x: auto;">
-          ${imagesHtml}
-        </div>
+      <!-- 首圖形象照（點擊進入燈箱後可左右滑動瀏覽其他照片） -->
+      <div class="relative w-full aspect-[4/5] min-h-[300px] overflow-hidden bg-stone-100 cursor-pointer" style="aspect-ratio: 4/5; min-height: 300px;" onclick="openLightbox('${picsJson}', 0, '${m.name}')">
+        <img src="${coverPhoto}" class="w-full h-full object-cover object-top transition-transform duration-500 group-hover:scale-105" alt="${m.name}" style="width: 100%; height: 100%; display: block;" loading="lazy" decoding="async" onerror="this.onerror=null; this.src='static/masters/taipei/Ace.webp';">
         <!-- 地區浮動標籤 -->
-        <div class="absolute top-3 left-3 bg-white/90 backdrop-blur-md px-2.5 py-1 rounded-full text-[10px] font-bold text-amber-800 border border-amber-200 shadow-xs z-10">
+        <div class="absolute top-3 left-3 bg-white/90 backdrop-blur-md px-2.5 py-1 rounded-full text-[10px] font-bold text-amber-800 border border-amber-200 shadow-xs z-10 pointer-events-none">
           ${m.region}
         </div>
-        ${dotsHtml}
+        ${multiBadge}
       </div>
 
       <!-- 師傅資料 -->
@@ -2426,44 +2420,199 @@ window.closeLineRedirectModal = function() {
   }
 };
 
-// 12. 大圖燈箱 (Lightbox Modal)
-window.openLightbox = function(picsJson, index) {
+// 12. 大圖燈箱 (Lightbox Modal · 支援左右滑動切換多張照片)
+let lightboxSuppressBackdropClick = false;
+let lightboxTrackBound = false;
+
+function bindLightboxTrackEvents(track) {
+  if (!track || lightboxTrackBound) return;
+  lightboxTrackBound = true;
+
+  let isDragging = false;
+  let startX = 0;
+  let startScrollLeft = 0;
+  let lastDx = 0;
+
+  track.addEventListener('mousedown', (e) => {
+    if (e.button !== 0 || currentLightboxImages.length <= 1) return;
+    isDragging = true;
+    startX = e.clientX;
+    startScrollLeft = track.scrollLeft;
+    lastDx = 0;
+    lightboxSuppressBackdropClick = false;
+    track.style.scrollSnapType = 'none';
+    track.classList.add('cursor-grabbing');
+  });
+
+  window.addEventListener('mousemove', (e) => {
+    if (!isDragging) return;
+    lastDx = e.clientX - startX;
+    if (Math.abs(lastDx) > 6) {
+      lightboxSuppressBackdropClick = true;
+    }
+    track.scrollLeft = startScrollLeft - lastDx;
+  });
+
+  const endMouseDrag = () => {
+    if (!isDragging) return;
+    isDragging = false;
+    track.style.scrollSnapType = '';
+    track.classList.remove('cursor-grabbing');
+
+    if (Math.abs(lastDx) > 45) {
+      const target = lastDx < 0
+        ? Math.min(currentLightboxImages.length - 1, currentLightboxIndex + 1)
+        : Math.max(0, currentLightboxIndex - 1);
+      goToLightboxSlide(target);
+    } else {
+      goToLightboxSlide(currentLightboxIndex);
+    }
+
+    if (lightboxSuppressBackdropClick) {
+      setTimeout(() => { lightboxSuppressBackdropClick = false; }, 60);
+    }
+  };
+
+  window.addEventListener('mouseup', endMouseDrag);
+}
+
+function updateLightboxUI(index) {
+  currentLightboxIndex = index;
+  const total = currentLightboxImages.length;
+  const counter = document.getElementById('lightbox-counter');
+  if (counter && total > 1) {
+    counter.innerText = `${index + 1} / ${total}`;
+  }
+  const dots = document.getElementById('lightbox-dots')?.children || [];
+  for (let i = 0; i < dots.length; i++) {
+    dots[i].classList.toggle('active', i === index);
+  }
+}
+
+window.openLightbox = function(picsJson, startIndex, altText) {
   try {
-    currentLightboxImages = JSON.parse(decodeURIComponent(picsJson));
+    const parsed = JSON.parse(decodeURIComponent(picsJson));
+    currentLightboxImages = Array.isArray(parsed) ? parsed.filter(Boolean) : [];
   } catch (e) {
     currentLightboxImages = [];
   }
   if (!currentLightboxImages || currentLightboxImages.length === 0) return;
-  currentLightboxIndex = index || 0;
-  updateLightbox();
+
+  const safeIndex = Math.max(0, Math.min(Number(startIndex) || 0, currentLightboxImages.length - 1));
+  currentLightboxIndex = safeIndex;
 
   const modal = document.getElementById('lightbox-modal');
+  const track = document.getElementById('lightbox-track');
+  const prevBtn = document.getElementById('lightbox-prev');
+  const nextBtn = document.getElementById('lightbox-next');
+  const hint = document.getElementById('lightbox-hint');
+  const counter = document.getElementById('lightbox-counter');
+  const dots = document.getElementById('lightbox-dots');
+  const hasMultiple = currentLightboxImages.length > 1;
+
+  bindLightboxTrackEvents(track);
+
+  track.innerHTML = '';
+  track.classList.toggle('cursor-grab', hasMultiple);
+
+  currentLightboxImages.forEach((src, i) => {
+    const slide = document.createElement('div');
+    slide.className = 'w-full h-full flex-shrink-0 snap-center flex items-center justify-center px-2 sm:px-10';
+    const img = document.createElement('img');
+    img.src = src;
+    img.alt = altText ? `${altText}${hasMultiple ? ` (${i + 1}/${currentLightboxImages.length})` : ''}` : '';
+    img.draggable = false;
+    img.className = 'max-h-[78vh] max-w-full object-contain rounded-xl shadow-2xl select-none';
+    slide.appendChild(img);
+    track.appendChild(slide);
+  });
+
+  dots.innerHTML = '';
+  if (hasMultiple) {
+    currentLightboxImages.forEach((_, i) => {
+      const dot = document.createElement('button');
+      dot.type = 'button';
+      dot.setAttribute('aria-label', `第 ${i + 1} 張照片`);
+      dot.className = `dot cursor-pointer ${i === safeIndex ? 'active' : ''}`;
+      dot.onclick = (ev) => {
+        ev.stopPropagation();
+        goToLightboxSlide(i);
+      };
+      dots.appendChild(dot);
+    });
+  }
+
+  if (prevBtn) prevBtn.classList.toggle('hidden', !hasMultiple);
+  if (nextBtn) nextBtn.classList.toggle('hidden', !hasMultiple);
+  if (hint) hint.classList.toggle('hidden', !hasMultiple);
+  if (counter) counter.classList.toggle('hidden', !hasMultiple);
+
   modal.classList.remove('hidden');
   modal.classList.add('flex');
+  document.body.style.overflow = 'hidden';
+
+  updateLightboxUI(safeIndex);
+
+  requestAnimationFrame(() => {
+    track.scrollTo({ left: safeIndex * track.clientWidth, behavior: 'auto' });
+  });
 };
 
-function updateLightbox() {
-  const img = document.getElementById('lightbox-img');
-  img.src = currentLightboxImages[currentLightboxIndex];
+window.goToLightboxSlide = function(index) {
+  const track = document.getElementById('lightbox-track');
+  if (!track || currentLightboxImages.length === 0) return;
+  const clamped = Math.max(0, Math.min(index, currentLightboxImages.length - 1));
+  track.scrollTo({ left: clamped * track.clientWidth, behavior: 'smooth' });
+  updateLightboxUI(clamped);
+};
 
-  const dotsContainer = document.getElementById('lightbox-dots');
-  dotsContainer.innerHTML = '';
-  currentLightboxImages.forEach((_, i) => {
-    const dot = document.createElement('div');
-    dot.className = `w-2 h-2 rounded-full cursor-pointer transition-all ${i === currentLightboxIndex ? 'bg-amber-400 w-5' : 'bg-white/40'}`;
-    dot.onclick = () => {
-      currentLightboxIndex = i;
-      updateLightbox();
-    };
-    dotsContainer.appendChild(dot);
-  });
-}
+window.navigateLightbox = function(delta) {
+  if (currentLightboxImages.length <= 1) return;
+  const total = currentLightboxImages.length;
+  const nextIdx = (currentLightboxIndex + delta + total) % total;
+  goToLightboxSlide(nextIdx);
+};
+
+window.handleLightboxScroll = function() {
+  const track = document.getElementById('lightbox-track');
+  if (!track || !track.clientWidth || currentLightboxImages.length <= 1) return;
+  const idx = Math.round(track.scrollLeft / track.clientWidth);
+  const clamped = Math.max(0, Math.min(idx, currentLightboxImages.length - 1));
+  if (clamped !== currentLightboxIndex) {
+    updateLightboxUI(clamped);
+  }
+};
+
+window.handleLightboxBackdropClick = function(event) {
+  if (lightboxSuppressBackdropClick) return;
+  if (event.target.closest('img') || event.target.closest('button')) return;
+  closeLightbox();
+};
 
 window.closeLightbox = function() {
   const modal = document.getElementById('lightbox-modal');
-  modal.classList.add('hidden');
-  modal.classList.remove('flex');
+  if (modal) {
+    modal.classList.add('hidden');
+    modal.classList.remove('flex');
+  }
+  document.body.style.overflow = '';
 };
+
+document.addEventListener('keydown', (e) => {
+  const modal = document.getElementById('lightbox-modal');
+  if (!modal || modal.classList.contains('hidden')) return;
+  if (e.key === 'Escape') closeLightbox();
+  else if (e.key === 'ArrowLeft') navigateLightbox(-1);
+  else if (e.key === 'ArrowRight') navigateLightbox(1);
+});
+
+window.addEventListener('resize', () => {
+  const modal = document.getElementById('lightbox-modal');
+  const track = document.getElementById('lightbox-track');
+  if (modal && !modal.classList.contains('hidden') && track && track.clientWidth) {
+    track.scrollTo({ left: currentLightboxIndex * track.clientWidth, behavior: 'auto' });
+  }
+});
 
 // 13. 顧客評價彈窗 (Review Modal)
 window.openReviewModal = async function(masterName) {
