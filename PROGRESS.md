@@ -26,11 +26,11 @@ Opa-line-ai-bot-web/
 │   ├── css/style.css       # 高奢視覺樣式 (香檳金/玫瑰粉)
 │   ├── js/customer.js      # 客人端互動邏輯 (時段計算、價格動態試算、oaMessage 組裝)
 │   ├── studio/             # 雙北西門私密工作室 4 張實景環境照片 (studio_1 ~ studio_4)
-│   └── masters/            # 43 位精選男師相簿 (雙北 / 台中 / 高雄 / 一日男友)
+│   └── masters/            # 42 位精選男師相簿 (雙北 / 台中 / 高雄 / 一日男友)
 └── data/
     ├── services.json       # 芳療服務療程項目與價格
     ├── pricing.json        # 計價配置 (西門工作室清潔費 $400、加時費、深夜加成、LINE ID: @thestrspa_female)
-    ├── masters_profile.json# 43 位師傅身材數據與照片路徑名冊
+    ├── masters_profile.json# 42 位師傅身材數據與照片路徑名冊
     ├── reviews.json        # 客戶真實好評資料
     └── bookings.json       # 送單備查紀錄
 ```
@@ -54,6 +54,12 @@ Opa-line-ai-bot-web/
 ## 📝 工作進度日誌 (Changelog)
 
 > **填寫規範**：請每次完成任務後，將最新的一筆日誌加在**本區塊的最上方**。
+
+### [2026-12-10 12:38] - 官網下架雙北師傅 Chou (v=8.17)
+- **操作者**：Antigravity (電腦端)
+- **本次改動內容**：
+  1. 依指示將雙北師傅 `Chou` 從女客官網完全下架（移除 `data/masters_profile.json`、`static/js/customer.js` 內嵌名冊、`data/reviews.json` 評價及 `static/masters/taipei/Chou.jpg`、`Chou.webp` 照片）。
+  2. 更新快取版本號至 `customer.js?v=8.17`（目前全站共 42 位師傅：雙北 31 位、台中 7 位、高雄 4 位、一日男友 4 位）。
 
 ### [2026-12-10 12:28] - 移除燈箱底部「左右滑動切換其他照片」提示字樣 (v=8.16)
 - **操作者**：Antigravity (電腦端)
