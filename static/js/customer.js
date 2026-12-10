@@ -1697,7 +1697,7 @@ function renderMasters() {
     const coverPhoto = photos[0] || 'static/masters/taipei/Ace.webp';
     const picsJson = encodeURIComponent(JSON.stringify(photos));
     const multiBadge = photos.length > 1
-      ? `<div class="absolute top-3 right-3 bg-black/60 backdrop-blur-md px-2 py-0.5 rounded-full text-[10px] font-bold text-white/95 border border-white/20 flex items-center gap-1 shadow-xs z-10 pointer-events-none"><i class="far fa-images text-amber-300"></i> ${photos.length}</div>`
+      ? `<div class="absolute top-2.5 right-2.5 bg-black/60 backdrop-blur-md px-2 py-0.5 rounded-full text-[10px] font-bold text-white/95 border border-white/20 flex items-center gap-1 shadow-xs z-10 pointer-events-none"><i class="far fa-images text-amber-300"></i> ${photos.length}</div>`
       : '';
 
     const card = document.createElement('div');
@@ -1709,13 +1709,9 @@ function renderMasters() {
     card.dataset.isBf = (m.is_date_boyfriend || (m.regions && m.regions.includes('一日男友')) || (m.region && m.region.includes('一日男友'))) ? 'true' : 'false';
 
     card.innerHTML = `
-      <!-- 首圖形象照（點擊進入燈箱後可左右滑動瀏覽其他照片） -->
-      <div class="relative w-full aspect-[4/5] min-h-[300px] overflow-hidden bg-stone-100 cursor-pointer" style="aspect-ratio: 4/5; min-height: 300px;" onclick="openLightbox('${picsJson}', 0, '${m.name}')">
-        <img src="${coverPhoto}" class="w-full h-full object-cover object-top transition-transform duration-500 group-hover:scale-105" alt="${m.name}" style="width: 100%; height: 100%; display: block;" loading="lazy" decoding="async" onerror="this.onerror=null; this.src='static/masters/taipei/Ace.webp';">
-        <!-- 地區浮動標籤 -->
-        <div class="absolute top-3 left-3 bg-white/90 backdrop-blur-md px-2.5 py-1 rounded-full text-[10px] font-bold text-amber-800 border border-amber-200 shadow-xs z-10 pointer-events-none">
-          ${m.region}
-        </div>
+      <!-- 首圖形象照（完整呈現整張不裁切，點擊進入燈箱後可左右滑動瀏覽其他照片） -->
+      <div class="relative w-full overflow-hidden bg-[#F5E8DA] cursor-pointer" onclick="openLightbox('${picsJson}', 0, '${m.name}')">
+        <img src="${coverPhoto}" class="w-full h-auto object-contain block" alt="${m.name}" width="1200" height="1080" style="width: 100%; height: auto; display: block;" loading="lazy" decoding="async" onerror="this.onerror=null; this.src='static/masters/taipei/Ace.webp';">
         ${multiBadge}
       </div>
 
@@ -1724,6 +1720,7 @@ function renderMasters() {
         <div>
           <div class="flex justify-between items-center mb-2">
             <h4 class="text-base font-extrabold text-stone-900 tracking-wide">${m.name}</h4>
+            <span class="px-2.5 py-0.5 rounded-full text-[10px] font-bold text-amber-800 bg-amber-50 border border-amber-200">${m.region}</span>
           </div>
 
           <!-- 身材數據簡潔標籤 -->
