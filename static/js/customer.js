@@ -1048,7 +1048,9 @@ const EMBEDDED_MASTERS = [
     "bio": "",
     "avatar": "/static/masters/taipei/Scott.webp",
     "images": [
-      "/static/masters/taipei/Scott.webp"
+      "/static/masters/taipei/Scott.webp",
+      "/static/masters/taipei/Scott_2.webp",
+      "/static/masters/taipei/Scott_3.webp"
     ],
     "specialties": [
       "油壓舒壓",

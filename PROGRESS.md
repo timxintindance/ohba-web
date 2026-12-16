@@ -55,6 +55,13 @@ Opa-line-ai-bot-web/
 
 > **填寫規範**：請每次完成任務後，將最新的一筆日誌加在**本區塊的最上方**。
 
+### [2026-12-16 10:10] - 雙北師傅 Scott 新增 2 張相簿照片（共 3 張） (v=8.18)
+- **操作者**：Antigravity (電腦端)
+- **圖片權威來源**：`I:\我的雲端硬碟\師傅圖片名單 網站用已挑選\女客\歐爸-台北舒緩按摩師傅\Scott`
+- **本次改動內容**：
+  1. 同步雙北師傅 `Scott` 新增的 2 張照片（`Scott_2.jpg` / `Scott_2.webp` 身材照、`Scott_3.jpg` / `Scott_3.webp` 生活照），首圖維持官方形象照 `Scott.webp`，卡片右上角自動顯示多圖徽章 `3`，點擊進入燈箱即可左右滑動瀏覽 3 張完整相簿。
+  2. 更新 `data/masters_profile.json`、`static/js/customer.js` (`EMBEDDED_MASTERS`) 與 `index.html` 快取版本號至 `customer.js?v=8.18`。
+
 ### [2026-12-10 12:38] - 官網下架雙北師傅 Chou (v=8.17)
 - **操作者**：Antigravity (電腦端)
 - **本次改動內容**：
