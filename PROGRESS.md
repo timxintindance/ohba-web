@@ -55,6 +55,13 @@ Opa-line-ai-bot-web/
 
 > **填寫規範**：請每次完成任務後，將最新的一筆日誌加在**本區塊的最上方**。
 
+### [2026-12-24 10:25] - 更新網站 `<title>` 與 `og:title` SEO 標題
+- **操作者**：Antigravity (T3 Code)
+- **本次改動內容**：
+  1. 將 `index.html` 的 `<title>` 與 `<meta property="og:title">` 同步更新為 `OHBA SPA | 女性按摩｜帥哥按摩｜仕女按摩`。
+  2. 檢查確認無 `twitter:title` 標籤，JSON-LD 僅含品牌名稱 `"name": "OHBA SPA"`（無舊標題），並維持 `meta description`、`og:description`、頁面文字、版面、功能與 `viewport` 完全不變。
+- **異動檔案**：`index.html`、`PROGRESS.md`
+
 ### [2026-12-16 10:10] - 雙北師傅 Scott 新增 2 張相簿照片（共 3 張） (v=8.18)
 - **操作者**：Antigravity (電腦端)
 - **圖片權威來源**：`I:\我的雲端硬碟\師傅圖片名單 網站用已挑選\女客\歐爸-台北舒緩按摩師傅\Scott`
