@@ -55,6 +55,13 @@ Opa-line-ai-bot-web/
 
 > **填寫規範**：請每次完成任務後，將最新的一筆日誌加在**本區塊的最上方**。
 
+### [2026-12-24 13:37] - 更新網站 `meta description` 與 `og:description` 第一句說明文字
+- **操作者**：Antigravity (T3 Code)
+- **本次改動內容**：
+  1. 將 `index.html` 的 `<meta name="description">` 與 `<meta property="og:description">` 第一句「OHBA SPA 女性專屬帥哥按摩舒壓」改為「OHBA SPA 女性按摩｜帥哥按摩｜仕女按摩」，其餘句子保持原樣。
+  2. 檢查確認無 `twitter:description` 標籤，並維持 `<title>`、`og:title`、JSON-LD、頁面文字、版面、功能與 `viewport` 完全不變。
+- **異動檔案**：`index.html`、`PROGRESS.md`
+
 ### [2026-12-24 10:25] - 更新網站 `<title>` 與 `og:title` SEO 標題
 - **操作者**：Antigravity (T3 Code)
 - **本次改動內容**：
