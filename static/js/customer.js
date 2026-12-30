@@ -274,8 +274,9 @@ const EMBEDDED_MASTERS = [
       "雙北推薦"
     ],
     "bio": "雙北地區資深男師 (182cm/87kg)。注重女性貴賓私密感受與力道偏好，手法純熟細膩，提供頂級外出到府與旅館舒壓體驗。",
-    "avatar": "/static/masters/taipei/Sunny.webp",
+    "avatar": "/static/masters/taipei/Sunny_4.webp",
     "images": [
+      "/static/masters/taipei/Sunny_4.webp",
       "/static/masters/taipei/Sunny.webp",
       "/static/masters/taipei/Sunny_2.webp",
       "/static/masters/taipei/Sunny_3.webp"

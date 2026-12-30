@@ -55,6 +55,13 @@ Opa-line-ai-bot-web/
 
 > **填寫規範**：請每次完成任務後，將最新的一筆日誌加在**本區塊的最上方**。
 
+### [2026-12-30 17:56] - 雙北師傅 Sunny 新增首圖形象照並置於第一張（共 4 張） (v=8.22)
+- **操作者**：Antigravity (T3 Code)
+- **本次改動內容**：
+  1. 依指示為雙北師傅 `Sunny` 新增形象照 `static/masters/taipei/Sunny_4.jpg` / `Sunny_4.webp`，並設為首圖（`avatar` 與 `images[0]`），原 3 張相簿照片接續排列於後（共 4 張）。
+  2. 同步更新 `data/masters_profile.json`、`static/js/customer.js`（`EMBEDDED_MASTERS`）與 `index.html` 快取版本號至 `customer.js?v=8.22`。
+- **異動檔案**：`static/masters/taipei/Sunny_4.jpg`、`static/masters/taipei/Sunny_4.webp`、`data/masters_profile.json`、`static/js/customer.js`、`index.html`、`PROGRESS.md`
+
 ### [2026-12-30 17:48] - 新增雙北師傅 RL (185/87/35) (v=8.21)
 - **操作者**：Antigravity (T3 Code)
 - **本次改動內容**：
