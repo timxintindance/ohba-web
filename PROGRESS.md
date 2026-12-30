@@ -55,6 +55,14 @@ Opa-line-ai-bot-web/
 
 > **填寫規範**：請每次完成任務後，將最新的一筆日誌加在**本區塊的最上方**。
 
+### [2026-12-30 17:30] - 新增雙北師傅 Ray (174/66/33) (v=8.20)
+- **操作者**：Antigravity (T3 Code)
+- **本次改動內容**：
+  1. 依指示新增雙北師傅 `Ray`（174cm / 66kg / 33歲，id: 49），轉換並上架形象照 `static/masters/taipei/Ray.jpg` 與 `static/masters/taipei/Ray.webp`。
+  2. 依 A–Z 順序插入 `R` 與 `Rex` 之間，同步更新 `data/masters_profile.json`、`static/js/customer.js`（`EMBEDDED_MASTERS`，全站共 43 位師傅：雙北 32 位、台中 7 位、高雄 4 位、一日男友 4 位）與 `data/reviews.json`。
+  3. 更新 `index.html` 腳本快取版本號至 `customer.js?v=8.20`。
+- **異動檔案**：`static/masters/taipei/Ray.jpg`、`static/masters/taipei/Ray.webp`、`data/masters_profile.json`、`static/js/customer.js`、`data/reviews.json`、`index.html`、`PROGRESS.md`
+
 ### [2026-12-30 15:49] - 移除網站「雙北西門工作室」區段與相關選項 (v=8.19)
 - **操作者**：Antigravity (T3 Code)
 - **本次改動內容**：
