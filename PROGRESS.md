@@ -55,6 +55,14 @@ Opa-line-ai-bot-web/
 
 > **填寫規範**：請每次完成任務後，將最新的一筆日誌加在**本區塊的最上方**。
 
+### [2026-12-30 15:49] - 移除網站「雙北西門工作室」區段與相關選項 (v=8.19)
+- **操作者**：Antigravity (T3 Code)
+- **本次改動內容**：
+  1. 依業務調整（日後不再提供工作室服務），完整移除 `index.html` 的「雙北西門工作室環境」區段（`#studio-section`）、Hero 徽章「雙北西門工作室（查看實景環境）」連結，以及預約表單內的「雙北西門工作室（+$400）」地點選項。
+  2. 同步移除跑馬燈公告、頁尾、`meta description`、`og:description` 與 JSON-LD 中的西門工作室字樣，僅保留雙北／台中／高雄外出到府旅館服務說明；並更新快取版本號至 `customer.js?v=8.19`。
+  3. 同步更新 `static/js/customer.js`（移除工作室清潔費 $400 計算與 `雙北西門工作室` 預設地點邏輯、清理內嵌師傅自介文字）與 `data/pricing.json`（移除 `studio_vip_ximen`、`studio_notice`）。
+- **異動檔案**：`index.html`、`static/js/customer.js`、`data/pricing.json`、`data/masters_profile.json`、`PROGRESS.md`
+
 ### [2026-12-24 13:37] - 更新網站 `meta description` 與 `og:description` 第一句說明文字
 - **操作者**：Antigravity (T3 Code)
 - **本次改動內容**：

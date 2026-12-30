@@ -240,7 +240,7 @@ const EMBEDDED_MASTERS = [
       "力道可調",
       "雙北推薦"
     ],
-    "bio": "雙北地區資深男師 (191cm/81kg)。注重女性貴賓私密感受與力道偏好，手法純熟細膩，提供頂級西門工作室與外出到府舒壓體驗。",
+    "bio": "雙北地區資深男師 (191cm/81kg)。注重女性貴賓私密感受與力道偏好，手法純熟細膩，提供頂級外出到府與旅館舒壓體驗。",
     "avatar": "/static/masters/taipei/ICE.webp",
     "images": [
       "/static/masters/taipei/ICE.webp",
@@ -273,7 +273,7 @@ const EMBEDDED_MASTERS = [
       "力道可調",
       "雙北推薦"
     ],
-    "bio": "雙北地區資深男師 (182cm/87kg)。注重女性貴賓私密感受與力道偏好，手法純熟細膩，提供頂級西門工作室與外出到府舒壓體驗。",
+    "bio": "雙北地區資深男師 (182cm/87kg)。注重女性貴賓私密感受與力道偏好，手法純熟細膩，提供頂級外出到府與旅館舒壓體驗。",
     "avatar": "/static/masters/taipei/Sunny.webp",
     "images": [
       "/static/masters/taipei/Sunny.webp",
@@ -340,7 +340,7 @@ const EMBEDDED_MASTERS = [
       "力道可調",
       "雙北推薦"
     ],
-    "bio": "雙北地區資深男師 (177cm/68kg)。注重女性貴賓私密感受與力道偏好，手法純熟細膩，提供頂級西門工作室與外出到府舒壓體驗。",
+    "bio": "雙北地區資深男師 (177cm/68kg)。注重女性貴賓私密感受與力道偏好，手法純熟細膩，提供頂級外出到府與旅館舒壓體驗。",
     "avatar": "/static/masters/taipei/Wayne.webp",
     "images": [
       "/static/masters/taipei/Wayne.webp",
@@ -374,7 +374,7 @@ const EMBEDDED_MASTERS = [
       "力道可調",
       "雙北推薦"
     ],
-    "bio": "雙北地區資深男師 (176cm/60kg)。注重女性貴賓私密感受與力道偏好，手法純熟細膩，提供頂級西門工作室與外出到府舒壓體驗。",
+    "bio": "雙北地區資深男師 (176cm/60kg)。注重女性貴賓私密感受與力道偏好，手法純熟細膩，提供頂級外出到府與旅館舒壓體驗。",
     "avatar": "/static/masters/taipei/RJ.webp",
     "images": [
       "/static/masters/taipei/RJ.webp"
@@ -441,7 +441,7 @@ const EMBEDDED_MASTERS = [
       "力道可調",
       "雙北推薦"
     ],
-    "bio": "雙北地區資深男師 (175cm/63kg)。注重女性貴賓私密感受與力道偏好，手法純熟細膩，提供頂級西門工作室與外出到府舒壓體驗。",
+    "bio": "雙北地區資深男師 (175cm/63kg)。注重女性貴賓私密感受與力道偏好，手法純熟細膩，提供頂級外出到府與旅館舒壓體驗。",
     "avatar": "/static/masters/taipei/J.webp",
     "images": [
       "/static/masters/taipei/J.webp",
@@ -475,7 +475,7 @@ const EMBEDDED_MASTERS = [
       "力道可調",
       "雙北推薦"
     ],
-    "bio": "雙北地區資深男師 (175cm/65kg)。注重女性貴賓私密感受與力道偏好，手法純熟細膩，提供頂級西門工作室與外出到府舒壓體驗。",
+    "bio": "雙北地區資深男師 (175cm/65kg)。注重女性貴賓私密感受與力道偏好，手法純熟細膩，提供頂級外出到府與旅館舒壓體驗。",
     "avatar": "/static/masters/taipei/Ace.webp",
     "images": [
       "/static/masters/taipei/Ace.webp"
@@ -540,7 +540,7 @@ const EMBEDDED_MASTERS = [
       "力道可調",
       "雙北推薦"
     ],
-    "bio": "雙北地區資深男師 (180cm/74kg)。注重女性貴賓私密感受與力道偏好，手法純熟細膩，提供頂級西門工作室與外出到府舒壓體驗。",
+    "bio": "雙北地區資深男師 (180cm/74kg)。注重女性貴賓私密感受與力道偏好，手法純熟細膩，提供頂級外出到府與旅館舒壓體驗。",
     "avatar": "/static/masters/taipei/Bryant.webp",
     "images": [
       "/static/masters/taipei/Bryant.webp"
@@ -572,7 +572,7 @@ const EMBEDDED_MASTERS = [
       "力道可調",
       "雙北推薦"
     ],
-    "bio": "雙北地區資深男師 (179cm/77kg)。注重女性貴賓私密感受與力道偏好，手法純熟細膩，提供頂級西門工作室與外出到府舒壓體驗。",
+    "bio": "雙北地區資深男師 (179cm/77kg)。注重女性貴賓私密感受與力道偏好，手法純熟細膩，提供頂級外出到府與旅館舒壓體驗。",
     "avatar": "/static/masters/taipei/Charles.webp",
     "images": [
       "/static/masters/taipei/Charles.webp"
@@ -637,7 +637,7 @@ const EMBEDDED_MASTERS = [
       "力道可調",
       "雙北推薦"
     ],
-    "bio": "雙北地區資深男師 (175cm/75kg)。注重女性貴賓私密感受與力道偏好，手法純熟細膩，提供頂級西門工作室與外出到府舒壓體驗。",
+    "bio": "雙北地區資深男師 (175cm/75kg)。注重女性貴賓私密感受與力道偏好，手法純熟細膩，提供頂級外出到府與旅館舒壓體驗。",
     "avatar": "/static/masters/taipei/Eric.webp",
     "images": [
       "/static/masters/taipei/Eric.webp"
@@ -669,7 +669,7 @@ const EMBEDDED_MASTERS = [
       "力道可調",
       "雙北推薦"
     ],
-    "bio": "雙北地區資深男師 (175cm/66kg)。注重女性貴賓私密感受與力道偏好，手法純熟細膩，提供頂級西門工作室與外出到府舒壓體驗。",
+    "bio": "雙北地區資深男師 (175cm/66kg)。注重女性貴賓私密感受與力道偏好，手法純熟細膩，提供頂級外出到府與旅館舒壓體驗。",
     "avatar": "/static/masters/taipei/Ethan.webp",
     "images": [
       "/static/masters/taipei/Ethan.webp"
@@ -701,7 +701,7 @@ const EMBEDDED_MASTERS = [
       "力道可調",
       "雙北推薦"
     ],
-    "bio": "雙北地區資深男師 (172cm/56kg)。注重女性貴賓私密感受與力道偏好，手法純熟細膩，提供頂級西門工作室與外出到府舒壓體驗。",
+    "bio": "雙北地區資深男師 (172cm/56kg)。注重女性貴賓私密感受與力道偏好，手法純熟細膩，提供頂級外出到府與旅館舒壓體驗。",
     "avatar": "/static/masters/taipei/Jax.webp",
     "images": [
       "/static/masters/taipei/Jax.webp"
@@ -733,7 +733,7 @@ const EMBEDDED_MASTERS = [
       "力道可調",
       "雙北推薦"
     ],
-    "bio": "雙北地區資深男師 (177cm/73kg)。注重女性貴賓私密感受與力道偏好，手法純熟細膩，提供頂級西門工作室與外出到府舒壓體驗。",
+    "bio": "雙北地區資深男師 (177cm/73kg)。注重女性貴賓私密感受與力道偏好，手法純熟細膩，提供頂級外出到府與旅館舒壓體驗。",
     "avatar": "/static/masters/taipei/Jay.webp",
     "images": [
       "/static/masters/taipei/Jay.webp",
@@ -795,7 +795,7 @@ const EMBEDDED_MASTERS = [
       "力道可調",
       "雙北推薦"
     ],
-    "bio": "身形勻稱修長 (173cm/60kg)，性格溫和紳士。專精女性芳療舒壓與深層筋膜放鬆，手法沉穩細膩，提供頂級西門工作室與外出到府舒壓體驗。",
+    "bio": "身形勻稱修長 (173cm/60kg)，性格溫和紳士。專精女性芳療舒壓與深層筋膜放鬆，手法沉穩細膩，提供頂級外出到府與旅館舒壓體驗。",
     "avatar": "/static/masters/taipei/Kenneth.webp",
     "images": [
       "/static/masters/taipei/Kenneth.webp"
@@ -827,7 +827,7 @@ const EMBEDDED_MASTERS = [
       "力道可調",
       "雙北推薦"
     ],
-    "bio": "雙北地區資深男師 (175cm/66kg)。注重女性貴賓私密感受與力道偏好，手法純熟細膩，提供頂級西門工作室與外出到府舒壓體驗。",
+    "bio": "雙北地區資深男師 (175cm/66kg)。注重女性貴賓私密感受與力道偏好，手法純熟細膩，提供頂級外出到府與旅館舒壓體驗。",
     "avatar": "/static/masters/taipei/Kevin.webp?v=2",
     "images": [
       "/static/masters/taipei/Kevin.webp?v=2"
@@ -917,7 +917,7 @@ const EMBEDDED_MASTERS = [
       "力道可調",
       "雙北推薦"
     ],
-    "bio": "雙北地區資深男師 (188cm/86kg)。注重女性貴賓私密感受與力道偏好，手法純熟細膩，提供頂級西門工作室與外出到府舒壓體驗。",
+    "bio": "雙北地區資深男師 (188cm/86kg)。注重女性貴賓私密感受與力道偏好，手法純熟細膩，提供頂級外出到府與旅館舒壓體驗。",
     "avatar": "/static/masters/taipei/R.webp",
     "images": [
       "/static/masters/taipei/R.webp"
@@ -949,7 +949,7 @@ const EMBEDDED_MASTERS = [
       "力道可調",
       "雙北推薦"
     ],
-    "bio": "雙北地區資深男師 (180cm/75kg)。注重女性貴賓私密感受與力道偏好，手法純熟細膩，提供頂級西門工作室與外出到府舒壓體驗。",
+    "bio": "雙北地區資深男師 (180cm/75kg)。注重女性貴賓私密感受與力道偏好，手法純熟細膩，提供頂級外出到府與旅館舒壓體驗。",
     "avatar": "/static/masters/taipei/Rex.webp",
     "images": [
       "/static/masters/taipei/Rex.webp"
@@ -981,7 +981,7 @@ const EMBEDDED_MASTERS = [
       "力道可調",
       "雙北推薦"
     ],
-    "bio": "雙北地區資深男師 (182cm/80kg)。注重女性貴賓私密感受與力道偏好，手法純熟細膩，提供頂級西門工作室與外出到府舒壓體驗。",
+    "bio": "雙北地區資深男師 (182cm/80kg)。注重女性貴賓私密感受與力道偏好，手法純熟細膩，提供頂級外出到府與旅館舒壓體驗。",
     "avatar": "/static/masters/taipei/Ryan.webp",
     "images": [
       "/static/masters/taipei/Ryan.webp"
@@ -1013,7 +1013,7 @@ const EMBEDDED_MASTERS = [
       "力道可調",
       "雙北推薦"
     ],
-    "bio": "雙北地區資深男師 (180cm/86kg)。注重女性貴賓私密感受與力道偏好，手法純熟細膩，提供頂級西門工作室與外出到府舒壓體驗。",
+    "bio": "雙北地區資深男師 (180cm/86kg)。注重女性貴賓私密感受與力道偏好，手法純熟細膩，提供頂級外出到府與旅館舒壓體驗。",
     "avatar": "/static/masters/taipei/S_1.webp",
     "images": [
       "/static/masters/taipei/S_1.webp",
@@ -1077,7 +1077,7 @@ const EMBEDDED_MASTERS = [
       "力道可調",
       "雙北推薦"
     ],
-    "bio": "雙北地區資深男師 (175cm/73kg)。注重女性貴賓私密感受與力道偏好，手法純熟細膩，提供頂級西門工作室與外出到府舒壓體驗。",
+    "bio": "雙北地區資深男師 (175cm/73kg)。注重女性貴賓私密感受與力道偏好，手法純熟細膩，提供頂級外出到府與旅館舒壓體驗。",
     "avatar": "/static/masters/taipei/Taeyang.webp",
     "images": [
       "/static/masters/taipei/Taeyang.webp"
@@ -1109,7 +1109,7 @@ const EMBEDDED_MASTERS = [
       "力道可調",
       "雙北推薦"
     ],
-    "bio": "身形挺拔 (183cm/77kg)，性格溫和紳士。專精女性芳療舒壓與深層筋膜放鬆，手法沉穩細膩，提供頂級西門工作室與外出到府舒壓體驗。",
+    "bio": "身形挺拔 (183cm/77kg)，性格溫和紳士。專精女性芳療舒壓與深層筋膜放鬆，手法沉穩細膩，提供頂級外出到府與旅館舒壓體驗。",
     "avatar": "/static/masters/taipei/Terry.webp",
     "images": [
       "/static/masters/taipei/Terry.webp"
@@ -1141,7 +1141,7 @@ const EMBEDDED_MASTERS = [
       "力道可調",
       "雙北推薦"
     ],
-    "bio": "身形挺拔 (175cm/70kg)，性格溫和紳士。專精女性芳療舒壓與深層筋膜放鬆，手法沉穩細膩，提供頂級西門工作室與外出到府舒壓體驗。",
+    "bio": "身形挺拔 (175cm/70kg)，性格溫和紳士。專精女性芳療舒壓與深層筋膜放鬆，手法沉穩細膩，提供頂級外出到府與旅館舒壓體驗。",
     "avatar": "/static/masters/taipei/Tree.webp",
     "images": [
       "/static/masters/taipei/Tree.webp"
@@ -1173,7 +1173,7 @@ const EMBEDDED_MASTERS = [
       "力道可調",
       "雙北推薦"
     ],
-    "bio": "雙北地區資深男師 (172cm/65kg)。注重女性貴賓私密感受與力道偏好，手法純熟細膩，提供頂級西門工作室與外出到府舒壓體驗。",
+    "bio": "雙北地區資深男師 (172cm/65kg)。注重女性貴賓私密感受與力道偏好，手法純熟細膩，提供頂級外出到府與旅館舒壓體驗。",
     "avatar": "/static/masters/taipei/Venson.webp",
     "images": [
       "/static/masters/taipei/Venson.webp"
@@ -1205,7 +1205,7 @@ const EMBEDDED_MASTERS = [
       "力道可調",
       "雙北推薦"
     ],
-    "bio": "雙北地區資深男師 (182cm/70kg)。注重女性貴賓私密感受與力道偏好，手法純熟細膩，提供頂級西門工作室與外出到府舒壓體驗。",
+    "bio": "雙北地區資深男師 (182cm/70kg)。注重女性貴賓私密感受與力道偏好，手法純熟細膩，提供頂級外出到府與旅館舒壓體驗。",
     "avatar": "/static/masters/taipei/Wei.webp",
     "images": [
       "/static/masters/taipei/Wei.webp"
@@ -1841,19 +1841,9 @@ function updateMasterDisplay() {
 
 // 4. 地點切換
 window.onLocationChange = function() {
-  const locRadios = document.getElementsByName('location-type');
-  let chosen = '外出到府/指定飯店';
-  for (let r of locRadios) {
-    if (r.checked) chosen = r.value;
-  }
+  studioFee = 0;
   const customBox = document.getElementById('custom-address-box');
-  if (chosen.includes('外出到府') || chosen.includes('飯店') || chosen.includes('外出服務')) {
-    studioFee = 0;
-    if (customBox) customBox.classList.remove('hidden');
-  } else {
-    studioFee = 400;
-    if (customBox) customBox.classList.add('hidden');
-  }
+  if (customBox) customBox.classList.remove('hidden');
   calculatePrice();
 };
 
@@ -1988,19 +1978,9 @@ function selectDate(dateStr) {
 
 // 地點切換 (Step 2，對照 STR)
 window.onLocationChange = function() {
-  const locRadios = document.getElementsByName('location-type');
-  let chosen = '雙北西門工作室';
-  for (let r of locRadios) {
-    if (r.checked) chosen = r.value;
-  }
+  studioFee = 0;
   const customBox = document.getElementById('custom-address-box');
-  if (chosen.includes('外出到府') || chosen.includes('飯店') || chosen.includes('外出服務')) {
-    studioFee = 0;
-    if (customBox) customBox.classList.remove('hidden');
-  } else {
-    studioFee = 400;
-    if (customBox) customBox.classList.add('hidden');
-  }
+  if (customBox) customBox.classList.remove('hidden');
   calculatePrice();
   buildPreview();
 };
@@ -2213,18 +2193,8 @@ function buildPreviewText() {
   }
 
   // 服務地點
-  let loc = '外出服務 (待專人確認地址)';
-  const locRadios = document.getElementsByName('location-type');
-  for (let r of locRadios) {
-    if (r.checked) {
-      if (r.value.includes('外出到府') || r.value.includes('飯店') || r.value.includes('外出服務')) {
-        const addr = (document.getElementById('custom-address-input')?.value || '').trim();
-        loc = addr ? `外出服務 (${addr})` : '外出服務 (待專人確認地址)';
-      } else {
-        loc = '雙北西門工作室';
-      }
-    }
-  }
+  const addr = (document.getElementById('custom-address-input')?.value || '').trim();
+  const loc = addr ? `外出服務 (${addr})` : '外出服務 (待專人確認地址)';
 
   // 備註
   const rawNotes = (document.getElementById('cust-notes')?.value || '').trim();
@@ -2310,18 +2280,8 @@ window.submitBookingToLine = async function(event) {
   }
 
   // 服務地點
-  let loc = '雙北西門工作室';
-  const locRadios = document.getElementsByName('location-type');
-  for (let r of locRadios) {
-    if (r.checked) {
-      if (r.value.includes('外出到府') || r.value.includes('飯店') || r.value.includes('外出服務')) {
-        const addr = (document.getElementById('custom-address-input')?.value || '').trim();
-        loc = addr ? `外出服務 (${addr})` : '外出服務 (待專人確認地址)';
-      } else {
-        loc = '雙北西門工作室';
-      }
-    }
-  }
+  const addr = (document.getElementById('custom-address-input')?.value || '').trim();
+  const loc = addr ? `外出服務 (${addr})` : '外出服務 (待專人確認地址)';
 
   const addons = [];
   if (document.getElementById('addon-couple')?.checked) addons.push('夫妻情侶按摩');
