@@ -55,6 +55,13 @@ Opa-line-ai-bot-web/
 
 > **填寫規範**：請每次完成任務後，將最新的一筆日誌加在**本區塊的最上方**。
 
+### [2027-01-01 18:12] - 官網下架雙北師傅 Charles (v=8.23)
+- **操作者**：Antigravity (T3 Code)
+- **本次改動內容**：
+  1. 依指示將雙北師傅 `Charles` 從女客官網完全下架（移除 `data/masters_profile.json`、`static/js/customer.js` 內嵌名冊、`data/reviews.json` 評價，以及 `static/masters/taipei/Charles.jpg`、`Charles.webp` 照片）。
+  2. 更新 `index.html` 腳本快取版本號至 `customer.js?v=8.23`（目前全站共 43 位師傅：雙北 32 位、台中 7 位、高雄 4 位、一日男友 4 位）。
+- **異動檔案**：`static/masters/taipei/Charles.jpg`（刪除）、`static/masters/taipei/Charles.webp`（刪除）、`data/masters_profile.json`、`static/js/customer.js`、`data/reviews.json`、`index.html`、`PROGRESS.md`
+
 ### [2026-12-30 17:56] - 雙北師傅 Sunny 新增首圖形象照並置於第一張（共 4 張） (v=8.22)
 - **操作者**：Antigravity (T3 Code)
 - **本次改動內容**：
