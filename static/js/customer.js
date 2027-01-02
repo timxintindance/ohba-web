@@ -221,7 +221,7 @@ function renderServices() {
   });
 }
 
-// 🌸 43 位精選師傅完整名冊內嵌備援 (確保 0 延遲、永不空白)
+// 🌸 42 位精選師傅完整名冊內嵌備援 (確保 0 延遲、永不空白)
 const EMBEDDED_MASTERS = [
   {
     "name": "ICE",
@@ -1187,38 +1187,6 @@ const EMBEDDED_MASTERS = [
     "rating": 10.0,
     "review_count": 35,
     "id": 47,
-    "popularity_score": 0.0
-  },
-  {
-    "name": "Venson",
-    "region": "雙北",
-    "regions": [
-      "雙北"
-    ],
-    "is_date_boyfriend": false,
-    "height": 172,
-    "weight": 65,
-    "age": 20,
-    "title": "雙北首席 · 舒緩芳療男師",
-    "tags": [
-      "紳士體貼",
-      "手法細膩",
-      "力道可調",
-      "雙北推薦"
-    ],
-    "bio": "雙北地區資深男師 (172cm/65kg)。注重女性貴賓私密感受與力道偏好，手法純熟細膩，提供頂級外出到府與旅館舒壓體驗。",
-    "avatar": "/static/masters/taipei/Venson.webp",
-    "images": [
-      "/static/masters/taipei/Venson.webp"
-    ],
-    "specialties": [
-      "高級指油壓芳療",
-      "深層筋膜舒緩",
-      "身體全效油推"
-    ],
-    "rating": 10.0,
-    "review_count": 52,
-    "id": 34,
     "popularity_score": 0.0
   },
   {
